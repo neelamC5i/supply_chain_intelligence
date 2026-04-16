@@ -1,0 +1,1801 @@
+date,vessel_id,route,status,port_name,port_country,port_status,affected_material,disruption_severity
+2026-01-01,V001,Atlantic,docked,Rotterdam,Netherlands,open,none,2.0
+2026-01-01,V002,Gulf,docked,Hormuz Terminal,UAE,open,none,3.8
+2026-01-01,V003,Gulf,docked,Hormuz Terminal,UAE,open,semiconductor,1.2
+2026-01-01,V004,Atlantic,in-transit,Rotterdam,Netherlands,open,none,3.6
+2026-01-01,V005,Pacific,in-transit,Shanghai Port,China,open,aluminum,0.7
+2026-01-01,V006,Red Sea,docked,Jeddah Port,Saudi Arabia,open,none,3.2
+2026-01-01,V007,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,tungsten,1.6
+2026-01-01,V008,Gulf,docked,Hormuz Terminal,UAE,open,semiconductor,2.7
+2026-01-01,V009,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,helium,3.1
+2026-01-01,V010,Pacific,in-transit,Shanghai Port,China,open,none,0.1
+2026-01-01,V011,Red Sea,docked,Jeddah Port,Saudi Arabia,open,none,1.0
+2026-01-01,V012,Pacific,docked,Shanghai Port,China,open,tungsten,1.9
+2026-01-01,V013,Atlantic,in-transit,Rotterdam,Netherlands,open,none,0.5
+2026-01-01,V014,Atlantic,in-transit,Rotterdam,Netherlands,open,none,1.0
+2026-01-01,V015,Gulf,in-transit,Hormuz Terminal,UAE,open,none,0.5
+2026-01-01,V016,Gulf,in-transit,Hormuz Terminal,UAE,open,tungsten,0.0
+2026-01-01,V017,Atlantic,docked,Rotterdam,Netherlands,open,tungsten,3.9
+2026-01-01,V018,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,aluminum,3.9
+2026-01-01,V019,Gulf,in-transit,Hormuz Terminal,UAE,open,aluminum,1.6
+2026-01-01,V020,Pacific,docked,Shanghai Port,China,open,aluminum,1.2
+2026-01-02,V001,Pacific,docked,Shanghai Port,China,open,helium,2.8
+2026-01-02,V002,Atlantic,in-transit,Rotterdam,Netherlands,open,aluminum,2.3
+2026-01-02,V003,Gulf,docked,Hormuz Terminal,UAE,open,semiconductor,1.8
+2026-01-02,V004,Atlantic,in-transit,Rotterdam,Netherlands,open,aluminum,3.7
+2026-01-02,V005,Atlantic,in-transit,Rotterdam,Netherlands,open,tungsten,1.3
+2026-01-02,V006,Gulf,in-transit,Hormuz Terminal,UAE,open,none,0.1
+2026-01-02,V007,Atlantic,docked,Rotterdam,Netherlands,open,aluminum,0.8
+2026-01-02,V008,Atlantic,docked,Rotterdam,Netherlands,open,none,3.8
+2026-01-02,V009,Pacific,docked,Shanghai Port,China,open,helium,1.3
+2026-01-02,V010,Pacific,in-transit,Shanghai Port,China,open,aluminum,4.0
+2026-01-02,V011,Pacific,in-transit,Shanghai Port,China,open,helium,2.6
+2026-01-02,V012,Gulf,docked,Hormuz Terminal,UAE,open,semiconductor,3.7
+2026-01-02,V013,Pacific,in-transit,Shanghai Port,China,open,aluminum,0.7
+2026-01-02,V014,Pacific,docked,Shanghai Port,China,open,tungsten,0.6
+2026-01-02,V015,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,semiconductor,3.5
+2026-01-02,V016,Atlantic,docked,Rotterdam,Netherlands,open,helium,3.9
+2026-01-02,V017,Pacific,docked,Shanghai Port,China,open,aluminum,1.3
+2026-01-02,V018,Red Sea,docked,Jeddah Port,Saudi Arabia,open,helium,0.3
+2026-01-02,V019,Pacific,docked,Shanghai Port,China,open,tungsten,3.8
+2026-01-02,V020,Gulf,in-transit,Hormuz Terminal,UAE,open,helium,1.6
+2026-01-03,V001,Gulf,docked,Hormuz Terminal,UAE,open,tungsten,0.6
+2026-01-03,V002,Atlantic,in-transit,Rotterdam,Netherlands,open,helium,3.5
+2026-01-03,V003,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,tungsten,0.9
+2026-01-03,V004,Pacific,in-transit,Shanghai Port,China,open,tungsten,3.6
+2026-01-03,V005,Red Sea,docked,Jeddah Port,Saudi Arabia,open,semiconductor,1.1
+2026-01-03,V006,Atlantic,in-transit,Rotterdam,Netherlands,open,none,1.5
+2026-01-03,V007,Atlantic,in-transit,Rotterdam,Netherlands,open,tungsten,2.5
+2026-01-03,V008,Atlantic,docked,Rotterdam,Netherlands,open,helium,1.6
+2026-01-03,V009,Gulf,docked,Hormuz Terminal,UAE,open,aluminum,2.1
+2026-01-03,V010,Red Sea,docked,Jeddah Port,Saudi Arabia,open,none,1.4
+2026-01-03,V011,Gulf,docked,Hormuz Terminal,UAE,open,tungsten,3.6
+2026-01-03,V012,Pacific,docked,Shanghai Port,China,open,tungsten,2.8
+2026-01-03,V013,Red Sea,docked,Jeddah Port,Saudi Arabia,open,tungsten,0.0
+2026-01-03,V014,Gulf,in-transit,Hormuz Terminal,UAE,open,tungsten,2.1
+2026-01-03,V015,Red Sea,docked,Jeddah Port,Saudi Arabia,open,none,2.8
+2026-01-03,V016,Pacific,docked,Shanghai Port,China,open,semiconductor,3.6
+2026-01-03,V017,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,aluminum,2.7
+2026-01-03,V018,Red Sea,docked,Jeddah Port,Saudi Arabia,open,tungsten,0.3
+2026-01-03,V019,Gulf,in-transit,Hormuz Terminal,UAE,open,none,3.2
+2026-01-03,V020,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,semiconductor,4.0
+2026-01-04,V001,Gulf,in-transit,Hormuz Terminal,UAE,open,helium,0.7
+2026-01-04,V002,Gulf,docked,Hormuz Terminal,UAE,open,helium,1.6
+2026-01-04,V003,Gulf,in-transit,Hormuz Terminal,UAE,open,helium,3.0
+2026-01-04,V004,Red Sea,docked,Jeddah Port,Saudi Arabia,open,aluminum,2.8
+2026-01-04,V005,Pacific,docked,Shanghai Port,China,open,none,0.9
+2026-01-04,V006,Atlantic,in-transit,Rotterdam,Netherlands,open,semiconductor,0.2
+2026-01-04,V007,Atlantic,in-transit,Rotterdam,Netherlands,open,none,0.5
+2026-01-04,V008,Gulf,in-transit,Hormuz Terminal,UAE,open,aluminum,3.7
+2026-01-04,V009,Atlantic,docked,Rotterdam,Netherlands,open,helium,1.4
+2026-01-04,V010,Pacific,docked,Shanghai Port,China,open,semiconductor,2.9
+2026-01-04,V011,Atlantic,in-transit,Rotterdam,Netherlands,open,aluminum,0.6
+2026-01-04,V012,Atlantic,in-transit,Rotterdam,Netherlands,open,none,1.6
+2026-01-04,V013,Gulf,in-transit,Hormuz Terminal,UAE,open,tungsten,1.2
+2026-01-04,V014,Gulf,in-transit,Hormuz Terminal,UAE,open,tungsten,0.4
+2026-01-04,V015,Pacific,docked,Shanghai Port,China,open,aluminum,2.2
+2026-01-04,V016,Gulf,docked,Hormuz Terminal,UAE,open,semiconductor,3.5
+2026-01-04,V017,Gulf,docked,Hormuz Terminal,UAE,open,semiconductor,1.7
+2026-01-04,V018,Atlantic,docked,Rotterdam,Netherlands,open,semiconductor,2.3
+2026-01-04,V019,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,tungsten,0.8
+2026-01-04,V020,Atlantic,docked,Rotterdam,Netherlands,open,semiconductor,0.9
+2026-01-05,V001,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,aluminum,2.7
+2026-01-05,V002,Atlantic,in-transit,Rotterdam,Netherlands,open,tungsten,0.4
+2026-01-05,V003,Pacific,docked,Shanghai Port,China,open,none,2.3
+2026-01-05,V004,Gulf,docked,Hormuz Terminal,UAE,open,helium,2.4
+2026-01-05,V005,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,semiconductor,0.7
+2026-01-05,V006,Red Sea,docked,Jeddah Port,Saudi Arabia,open,aluminum,0.0
+2026-01-05,V007,Pacific,docked,Shanghai Port,China,open,none,1.6
+2026-01-05,V008,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,aluminum,1.8
+2026-01-05,V009,Pacific,in-transit,Shanghai Port,China,open,helium,0.1
+2026-01-05,V010,Atlantic,in-transit,Rotterdam,Netherlands,open,aluminum,2.9
+2026-01-05,V011,Atlantic,in-transit,Rotterdam,Netherlands,open,semiconductor,0.8
+2026-01-05,V012,Pacific,docked,Shanghai Port,China,open,semiconductor,0.5
+2026-01-05,V013,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,semiconductor,2.2
+2026-01-05,V014,Pacific,in-transit,Shanghai Port,China,open,semiconductor,1.8
+2026-01-05,V015,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,tungsten,2.5
+2026-01-05,V016,Red Sea,docked,Jeddah Port,Saudi Arabia,open,semiconductor,2.0
+2026-01-05,V017,Gulf,docked,Hormuz Terminal,UAE,open,none,2.0
+2026-01-05,V018,Atlantic,docked,Rotterdam,Netherlands,open,helium,1.1
+2026-01-05,V019,Red Sea,docked,Jeddah Port,Saudi Arabia,open,helium,0.9
+2026-01-05,V020,Gulf,in-transit,Hormuz Terminal,UAE,open,helium,2.8
+2026-01-06,V001,Gulf,in-transit,Hormuz Terminal,UAE,open,none,2.5
+2026-01-06,V002,Gulf,docked,Hormuz Terminal,UAE,open,aluminum,1.2
+2026-01-06,V003,Red Sea,docked,Jeddah Port,Saudi Arabia,open,helium,2.9
+2026-01-06,V004,Atlantic,in-transit,Rotterdam,Netherlands,open,semiconductor,0.1
+2026-01-06,V005,Atlantic,docked,Rotterdam,Netherlands,open,semiconductor,3.9
+2026-01-06,V006,Pacific,in-transit,Shanghai Port,China,open,semiconductor,0.7
+2026-01-06,V007,Atlantic,docked,Rotterdam,Netherlands,open,semiconductor,0.7
+2026-01-06,V008,Atlantic,in-transit,Rotterdam,Netherlands,open,tungsten,0.3
+2026-01-06,V009,Red Sea,docked,Jeddah Port,Saudi Arabia,open,tungsten,1.2
+2026-01-06,V010,Gulf,in-transit,Hormuz Terminal,UAE,open,none,1.1
+2026-01-06,V011,Pacific,docked,Shanghai Port,China,open,aluminum,2.7
+2026-01-06,V012,Red Sea,docked,Jeddah Port,Saudi Arabia,open,aluminum,0.1
+2026-01-06,V013,Pacific,in-transit,Shanghai Port,China,open,helium,0.3
+2026-01-06,V014,Atlantic,docked,Rotterdam,Netherlands,open,tungsten,1.3
+2026-01-06,V015,Gulf,docked,Hormuz Terminal,UAE,open,none,2.5
+2026-01-06,V016,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,aluminum,2.0
+2026-01-06,V017,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,tungsten,0.9
+2026-01-06,V018,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,aluminum,1.2
+2026-01-06,V019,Gulf,in-transit,Hormuz Terminal,UAE,open,none,3.6
+2026-01-06,V020,Gulf,docked,Hormuz Terminal,UAE,open,helium,3.6
+2026-01-07,V001,Gulf,docked,Hormuz Terminal,UAE,open,tungsten,1.4
+2026-01-07,V002,Atlantic,in-transit,Rotterdam,Netherlands,open,helium,1.9
+2026-01-07,V003,Pacific,in-transit,Shanghai Port,China,open,none,2.6
+2026-01-07,V004,Pacific,docked,Shanghai Port,China,open,none,3.5
+2026-01-07,V005,Atlantic,in-transit,Rotterdam,Netherlands,open,none,1.0
+2026-01-07,V006,Red Sea,docked,Jeddah Port,Saudi Arabia,open,aluminum,3.2
+2026-01-07,V007,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,semiconductor,2.1
+2026-01-07,V008,Atlantic,docked,Rotterdam,Netherlands,open,semiconductor,0.1
+2026-01-07,V009,Pacific,docked,Shanghai Port,China,open,tungsten,1.9
+2026-01-07,V010,Pacific,in-transit,Shanghai Port,China,open,helium,0.8
+2026-01-07,V011,Gulf,docked,Hormuz Terminal,UAE,open,tungsten,2.7
+2026-01-07,V012,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,none,0.3
+2026-01-07,V013,Atlantic,docked,Rotterdam,Netherlands,open,tungsten,0.4
+2026-01-07,V014,Atlantic,in-transit,Rotterdam,Netherlands,open,tungsten,3.9
+2026-01-07,V015,Pacific,docked,Shanghai Port,China,open,semiconductor,1.3
+2026-01-07,V016,Atlantic,docked,Rotterdam,Netherlands,open,none,2.1
+2026-01-07,V017,Atlantic,docked,Rotterdam,Netherlands,open,helium,3.7
+2026-01-07,V018,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,helium,3.5
+2026-01-07,V019,Pacific,in-transit,Shanghai Port,China,open,helium,3.1
+2026-01-07,V020,Gulf,in-transit,Hormuz Terminal,UAE,open,helium,0.4
+2026-01-08,V001,Gulf,docked,Hormuz Terminal,UAE,open,aluminum,2.0
+2026-01-08,V002,Atlantic,in-transit,Rotterdam,Netherlands,open,none,0.0
+2026-01-08,V003,Gulf,docked,Hormuz Terminal,UAE,open,none,4.0
+2026-01-08,V004,Pacific,docked,Shanghai Port,China,open,tungsten,1.8
+2026-01-08,V005,Atlantic,docked,Rotterdam,Netherlands,open,aluminum,0.3
+2026-01-08,V006,Gulf,in-transit,Hormuz Terminal,UAE,open,helium,1.7
+2026-01-08,V007,Red Sea,docked,Jeddah Port,Saudi Arabia,open,aluminum,3.1
+2026-01-08,V008,Gulf,docked,Hormuz Terminal,UAE,open,tungsten,0.3
+2026-01-08,V009,Gulf,in-transit,Hormuz Terminal,UAE,open,semiconductor,2.7
+2026-01-08,V010,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,tungsten,1.9
+2026-01-08,V011,Gulf,docked,Hormuz Terminal,UAE,open,semiconductor,2.6
+2026-01-08,V012,Gulf,in-transit,Hormuz Terminal,UAE,open,helium,1.7
+2026-01-08,V013,Pacific,docked,Shanghai Port,China,open,semiconductor,2.7
+2026-01-08,V014,Gulf,in-transit,Hormuz Terminal,UAE,open,helium,1.8
+2026-01-08,V015,Gulf,in-transit,Hormuz Terminal,UAE,open,tungsten,0.4
+2026-01-08,V016,Pacific,in-transit,Shanghai Port,China,open,helium,1.9
+2026-01-08,V017,Red Sea,docked,Jeddah Port,Saudi Arabia,open,tungsten,2.7
+2026-01-08,V018,Atlantic,docked,Rotterdam,Netherlands,open,semiconductor,2.6
+2026-01-08,V019,Atlantic,in-transit,Rotterdam,Netherlands,open,semiconductor,1.2
+2026-01-08,V020,Pacific,docked,Shanghai Port,China,open,semiconductor,0.8
+2026-01-09,V001,Atlantic,in-transit,Rotterdam,Netherlands,open,helium,2.9
+2026-01-09,V002,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,aluminum,2.4
+2026-01-09,V003,Pacific,in-transit,Shanghai Port,China,open,semiconductor,2.3
+2026-01-09,V004,Red Sea,docked,Jeddah Port,Saudi Arabia,open,none,3.7
+2026-01-09,V005,Pacific,docked,Shanghai Port,China,open,none,3.3
+2026-01-09,V006,Red Sea,docked,Jeddah Port,Saudi Arabia,open,aluminum,3.2
+2026-01-09,V007,Gulf,in-transit,Hormuz Terminal,UAE,open,tungsten,0.4
+2026-01-09,V008,Gulf,docked,Hormuz Terminal,UAE,open,aluminum,2.1
+2026-01-09,V009,Gulf,docked,Hormuz Terminal,UAE,open,none,3.1
+2026-01-09,V010,Atlantic,docked,Rotterdam,Netherlands,open,none,1.9
+2026-01-09,V011,Red Sea,docked,Jeddah Port,Saudi Arabia,open,none,0.3
+2026-01-09,V012,Pacific,in-transit,Shanghai Port,China,open,aluminum,3.5
+2026-01-09,V013,Pacific,docked,Shanghai Port,China,open,aluminum,1.2
+2026-01-09,V014,Gulf,docked,Hormuz Terminal,UAE,open,semiconductor,0.2
+2026-01-09,V015,Atlantic,docked,Rotterdam,Netherlands,open,helium,4.0
+2026-01-09,V016,Gulf,in-transit,Hormuz Terminal,UAE,open,tungsten,0.1
+2026-01-09,V017,Atlantic,docked,Rotterdam,Netherlands,open,tungsten,1.3
+2026-01-09,V018,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,helium,2.1
+2026-01-09,V019,Gulf,docked,Hormuz Terminal,UAE,open,helium,3.4
+2026-01-09,V020,Atlantic,docked,Rotterdam,Netherlands,open,none,3.7
+2026-01-10,V001,Pacific,docked,Shanghai Port,China,open,none,0.8
+2026-01-10,V002,Atlantic,docked,Rotterdam,Netherlands,open,semiconductor,3.6
+2026-01-10,V003,Pacific,in-transit,Shanghai Port,China,open,aluminum,0.8
+2026-01-10,V004,Atlantic,docked,Rotterdam,Netherlands,open,aluminum,3.9
+2026-01-10,V005,Red Sea,docked,Jeddah Port,Saudi Arabia,open,semiconductor,3.7
+2026-01-10,V006,Red Sea,docked,Jeddah Port,Saudi Arabia,open,none,2.2
+2026-01-10,V007,Gulf,in-transit,Hormuz Terminal,UAE,open,semiconductor,2.0
+2026-01-10,V008,Atlantic,docked,Rotterdam,Netherlands,open,none,1.9
+2026-01-10,V009,Atlantic,in-transit,Rotterdam,Netherlands,open,helium,2.0
+2026-01-10,V010,Gulf,in-transit,Hormuz Terminal,UAE,open,tungsten,1.3
+2026-01-10,V011,Atlantic,docked,Rotterdam,Netherlands,open,aluminum,0.6
+2026-01-10,V012,Pacific,in-transit,Shanghai Port,China,open,aluminum,3.9
+2026-01-10,V013,Atlantic,docked,Rotterdam,Netherlands,open,semiconductor,1.4
+2026-01-10,V014,Pacific,in-transit,Shanghai Port,China,open,tungsten,1.1
+2026-01-10,V015,Gulf,in-transit,Hormuz Terminal,UAE,open,tungsten,2.7
+2026-01-10,V016,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,helium,2.4
+2026-01-10,V017,Gulf,in-transit,Hormuz Terminal,UAE,open,aluminum,1.4
+2026-01-10,V018,Pacific,docked,Shanghai Port,China,open,aluminum,3.5
+2026-01-10,V019,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,tungsten,3.3
+2026-01-10,V020,Gulf,in-transit,Hormuz Terminal,UAE,open,semiconductor,0.4
+2026-01-11,V001,Atlantic,in-transit,Rotterdam,Netherlands,open,aluminum,0.1
+2026-01-11,V002,Pacific,in-transit,Shanghai Port,China,open,tungsten,2.7
+2026-01-11,V003,Pacific,docked,Shanghai Port,China,open,none,0.8
+2026-01-11,V004,Pacific,docked,Shanghai Port,China,open,none,0.8
+2026-01-11,V005,Pacific,in-transit,Shanghai Port,China,open,tungsten,3.0
+2026-01-11,V006,Pacific,docked,Shanghai Port,China,open,tungsten,2.3
+2026-01-11,V007,Atlantic,docked,Rotterdam,Netherlands,open,semiconductor,2.9
+2026-01-11,V008,Atlantic,in-transit,Rotterdam,Netherlands,open,helium,2.1
+2026-01-11,V009,Gulf,docked,Hormuz Terminal,UAE,open,semiconductor,3.0
+2026-01-11,V010,Pacific,docked,Shanghai Port,China,open,tungsten,3.5
+2026-01-11,V011,Gulf,in-transit,Hormuz Terminal,UAE,open,semiconductor,0.1
+2026-01-11,V012,Atlantic,docked,Rotterdam,Netherlands,open,tungsten,1.4
+2026-01-11,V013,Pacific,docked,Shanghai Port,China,open,tungsten,0.4
+2026-01-11,V014,Atlantic,docked,Rotterdam,Netherlands,open,helium,3.3
+2026-01-11,V015,Red Sea,docked,Jeddah Port,Saudi Arabia,open,aluminum,1.2
+2026-01-11,V016,Red Sea,docked,Jeddah Port,Saudi Arabia,open,helium,1.0
+2026-01-11,V017,Pacific,in-transit,Shanghai Port,China,open,tungsten,3.5
+2026-01-11,V018,Atlantic,in-transit,Rotterdam,Netherlands,open,aluminum,0.1
+2026-01-11,V019,Gulf,docked,Hormuz Terminal,UAE,open,none,0.6
+2026-01-11,V020,Atlantic,docked,Rotterdam,Netherlands,open,tungsten,3.0
+2026-01-12,V001,Pacific,docked,Shanghai Port,China,open,tungsten,3.4
+2026-01-12,V002,Gulf,in-transit,Hormuz Terminal,UAE,open,none,1.3
+2026-01-12,V003,Atlantic,in-transit,Rotterdam,Netherlands,open,helium,1.7
+2026-01-12,V004,Atlantic,docked,Rotterdam,Netherlands,open,tungsten,3.3
+2026-01-12,V005,Atlantic,docked,Rotterdam,Netherlands,open,helium,1.7
+2026-01-12,V006,Atlantic,docked,Rotterdam,Netherlands,open,none,0.3
+2026-01-12,V007,Pacific,in-transit,Shanghai Port,China,open,tungsten,0.1
+2026-01-12,V008,Gulf,docked,Hormuz Terminal,UAE,open,helium,0.7
+2026-01-12,V009,Red Sea,docked,Jeddah Port,Saudi Arabia,open,tungsten,1.1
+2026-01-12,V010,Atlantic,in-transit,Rotterdam,Netherlands,open,tungsten,3.0
+2026-01-12,V011,Gulf,in-transit,Hormuz Terminal,UAE,open,none,1.4
+2026-01-12,V012,Gulf,in-transit,Hormuz Terminal,UAE,open,tungsten,0.4
+2026-01-12,V013,Gulf,in-transit,Hormuz Terminal,UAE,open,aluminum,0.1
+2026-01-12,V014,Gulf,docked,Hormuz Terminal,UAE,open,none,1.6
+2026-01-12,V015,Atlantic,in-transit,Rotterdam,Netherlands,open,helium,3.5
+2026-01-12,V016,Atlantic,in-transit,Rotterdam,Netherlands,open,none,3.1
+2026-01-12,V017,Atlantic,docked,Rotterdam,Netherlands,open,semiconductor,0.3
+2026-01-12,V018,Gulf,in-transit,Hormuz Terminal,UAE,open,tungsten,3.7
+2026-01-12,V019,Atlantic,in-transit,Rotterdam,Netherlands,open,none,0.4
+2026-01-12,V020,Atlantic,docked,Rotterdam,Netherlands,open,none,1.5
+2026-01-13,V001,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,tungsten,4.0
+2026-01-13,V002,Red Sea,docked,Jeddah Port,Saudi Arabia,open,aluminum,3.8
+2026-01-13,V003,Atlantic,docked,Rotterdam,Netherlands,open,tungsten,0.5
+2026-01-13,V004,Atlantic,in-transit,Rotterdam,Netherlands,open,aluminum,4.0
+2026-01-13,V005,Pacific,in-transit,Shanghai Port,China,open,none,1.8
+2026-01-13,V006,Red Sea,docked,Jeddah Port,Saudi Arabia,open,helium,1.5
+2026-01-13,V007,Pacific,docked,Shanghai Port,China,open,semiconductor,3.2
+2026-01-13,V008,Pacific,docked,Shanghai Port,China,open,helium,0.1
+2026-01-13,V009,Red Sea,docked,Jeddah Port,Saudi Arabia,open,none,0.5
+2026-01-13,V010,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,tungsten,0.4
+2026-01-13,V011,Pacific,in-transit,Shanghai Port,China,open,tungsten,2.8
+2026-01-13,V012,Pacific,in-transit,Shanghai Port,China,open,none,2.5
+2026-01-13,V013,Atlantic,docked,Rotterdam,Netherlands,open,none,3.1
+2026-01-13,V014,Atlantic,docked,Rotterdam,Netherlands,open,tungsten,1.5
+2026-01-13,V015,Pacific,in-transit,Shanghai Port,China,open,helium,2.3
+2026-01-13,V016,Atlantic,docked,Rotterdam,Netherlands,open,helium,1.4
+2026-01-13,V017,Atlantic,in-transit,Rotterdam,Netherlands,open,semiconductor,3.4
+2026-01-13,V018,Atlantic,in-transit,Rotterdam,Netherlands,open,tungsten,2.9
+2026-01-13,V019,Pacific,docked,Shanghai Port,China,open,semiconductor,0.4
+2026-01-13,V020,Pacific,docked,Shanghai Port,China,open,semiconductor,3.5
+2026-01-14,V001,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,none,1.4
+2026-01-14,V002,Atlantic,docked,Rotterdam,Netherlands,open,semiconductor,3.9
+2026-01-14,V003,Red Sea,docked,Jeddah Port,Saudi Arabia,open,helium,1.6
+2026-01-14,V004,Gulf,in-transit,Hormuz Terminal,UAE,open,tungsten,2.9
+2026-01-14,V005,Pacific,in-transit,Shanghai Port,China,open,helium,1.9
+2026-01-14,V006,Pacific,docked,Shanghai Port,China,open,aluminum,2.7
+2026-01-14,V007,Gulf,docked,Hormuz Terminal,UAE,open,aluminum,0.7
+2026-01-14,V008,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,none,2.4
+2026-01-14,V009,Pacific,in-transit,Shanghai Port,China,open,none,3.2
+2026-01-14,V010,Atlantic,docked,Rotterdam,Netherlands,open,semiconductor,0.6
+2026-01-14,V011,Gulf,in-transit,Hormuz Terminal,UAE,open,helium,3.8
+2026-01-14,V012,Pacific,in-transit,Shanghai Port,China,open,semiconductor,3.1
+2026-01-14,V013,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,aluminum,0.7
+2026-01-14,V014,Gulf,docked,Hormuz Terminal,UAE,open,semiconductor,2.2
+2026-01-14,V015,Pacific,in-transit,Shanghai Port,China,open,aluminum,3.9
+2026-01-14,V016,Pacific,docked,Shanghai Port,China,open,helium,2.7
+2026-01-14,V017,Atlantic,docked,Rotterdam,Netherlands,open,helium,3.7
+2026-01-14,V018,Atlantic,docked,Rotterdam,Netherlands,open,helium,3.2
+2026-01-14,V019,Pacific,in-transit,Shanghai Port,China,open,semiconductor,1.6
+2026-01-14,V020,Gulf,docked,Hormuz Terminal,UAE,open,tungsten,3.3
+2026-01-15,V001,Gulf,docked,Hormuz Terminal,UAE,open,none,1.0
+2026-01-15,V002,Pacific,docked,Shanghai Port,China,open,tungsten,1.5
+2026-01-15,V003,Pacific,docked,Shanghai Port,China,open,helium,3.4
+2026-01-15,V004,Red Sea,docked,Jeddah Port,Saudi Arabia,open,helium,3.9
+2026-01-15,V005,Pacific,in-transit,Shanghai Port,China,open,tungsten,3.6
+2026-01-15,V006,Pacific,in-transit,Shanghai Port,China,open,helium,0.7
+2026-01-15,V007,Pacific,in-transit,Shanghai Port,China,open,helium,3.9
+2026-01-15,V008,Pacific,in-transit,Shanghai Port,China,open,aluminum,2.6
+2026-01-15,V009,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,tungsten,1.8
+2026-01-15,V010,Pacific,docked,Shanghai Port,China,open,semiconductor,3.7
+2026-01-15,V011,Gulf,in-transit,Hormuz Terminal,UAE,open,helium,0.8
+2026-01-15,V012,Gulf,in-transit,Hormuz Terminal,UAE,open,helium,0.2
+2026-01-15,V013,Pacific,docked,Shanghai Port,China,open,helium,0.4
+2026-01-15,V014,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,helium,3.2
+2026-01-15,V015,Pacific,docked,Shanghai Port,China,open,none,2.7
+2026-01-15,V016,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,aluminum,2.3
+2026-01-15,V017,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,aluminum,2.3
+2026-01-15,V018,Gulf,in-transit,Hormuz Terminal,UAE,open,semiconductor,2.4
+2026-01-15,V019,Atlantic,docked,Rotterdam,Netherlands,open,aluminum,3.7
+2026-01-15,V020,Atlantic,docked,Rotterdam,Netherlands,open,tungsten,1.9
+2026-01-16,V001,Red Sea,docked,Jeddah Port,Saudi Arabia,open,semiconductor,1.9
+2026-01-16,V002,Pacific,docked,Shanghai Port,China,open,none,2.8
+2026-01-16,V003,Red Sea,docked,Jeddah Port,Saudi Arabia,open,tungsten,1.4
+2026-01-16,V004,Red Sea,docked,Jeddah Port,Saudi Arabia,open,aluminum,0.1
+2026-01-16,V005,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,aluminum,3.3
+2026-01-16,V006,Gulf,docked,Hormuz Terminal,UAE,open,aluminum,1.8
+2026-01-16,V007,Gulf,docked,Hormuz Terminal,UAE,open,tungsten,3.5
+2026-01-16,V008,Gulf,docked,Hormuz Terminal,UAE,open,aluminum,0.5
+2026-01-16,V009,Pacific,in-transit,Shanghai Port,China,open,none,2.3
+2026-01-16,V010,Red Sea,docked,Jeddah Port,Saudi Arabia,open,semiconductor,3.5
+2026-01-16,V011,Red Sea,docked,Jeddah Port,Saudi Arabia,open,aluminum,3.8
+2026-01-16,V012,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,helium,0.6
+2026-01-16,V013,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,tungsten,3.8
+2026-01-16,V014,Gulf,in-transit,Hormuz Terminal,UAE,open,helium,1.4
+2026-01-16,V015,Red Sea,docked,Jeddah Port,Saudi Arabia,open,none,1.9
+2026-01-16,V016,Pacific,docked,Shanghai Port,China,open,helium,3.3
+2026-01-16,V017,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,tungsten,3.2
+2026-01-16,V018,Pacific,docked,Shanghai Port,China,open,semiconductor,0.5
+2026-01-16,V019,Pacific,in-transit,Shanghai Port,China,open,tungsten,3.1
+2026-01-16,V020,Red Sea,docked,Jeddah Port,Saudi Arabia,open,aluminum,2.9
+2026-01-17,V001,Gulf,docked,Hormuz Terminal,UAE,open,tungsten,0.2
+2026-01-17,V002,Gulf,docked,Hormuz Terminal,UAE,open,helium,1.8
+2026-01-17,V003,Pacific,docked,Shanghai Port,China,open,none,3.6
+2026-01-17,V004,Gulf,docked,Hormuz Terminal,UAE,open,tungsten,3.9
+2026-01-17,V005,Gulf,docked,Hormuz Terminal,UAE,open,aluminum,2.6
+2026-01-17,V006,Atlantic,in-transit,Rotterdam,Netherlands,open,helium,3.4
+2026-01-17,V007,Atlantic,in-transit,Rotterdam,Netherlands,open,semiconductor,3.4
+2026-01-17,V008,Pacific,docked,Shanghai Port,China,open,semiconductor,2.5
+2026-01-17,V009,Red Sea,docked,Jeddah Port,Saudi Arabia,open,none,2.9
+2026-01-17,V010,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,aluminum,0.6
+2026-01-17,V011,Pacific,in-transit,Shanghai Port,China,open,semiconductor,2.2
+2026-01-17,V012,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,tungsten,1.9
+2026-01-17,V013,Pacific,docked,Shanghai Port,China,open,helium,3.5
+2026-01-17,V014,Atlantic,in-transit,Rotterdam,Netherlands,open,none,1.8
+2026-01-17,V015,Atlantic,docked,Rotterdam,Netherlands,open,semiconductor,1.9
+2026-01-17,V016,Gulf,docked,Hormuz Terminal,UAE,open,helium,0.1
+2026-01-17,V017,Atlantic,in-transit,Rotterdam,Netherlands,open,aluminum,3.3
+2026-01-17,V018,Atlantic,docked,Rotterdam,Netherlands,open,tungsten,2.9
+2026-01-17,V019,Pacific,in-transit,Shanghai Port,China,open,helium,1.6
+2026-01-17,V020,Pacific,in-transit,Shanghai Port,China,open,semiconductor,3.4
+2026-01-18,V001,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,helium,2.4
+2026-01-18,V002,Gulf,docked,Hormuz Terminal,UAE,open,semiconductor,0.0
+2026-01-18,V003,Pacific,in-transit,Shanghai Port,China,open,none,3.3
+2026-01-18,V004,Gulf,in-transit,Hormuz Terminal,UAE,open,tungsten,2.7
+2026-01-18,V005,Red Sea,docked,Jeddah Port,Saudi Arabia,open,tungsten,1.1
+2026-01-18,V006,Atlantic,docked,Rotterdam,Netherlands,open,helium,1.8
+2026-01-18,V007,Atlantic,in-transit,Rotterdam,Netherlands,open,helium,3.5
+2026-01-18,V008,Pacific,docked,Shanghai Port,China,open,none,2.6
+2026-01-18,V009,Gulf,in-transit,Hormuz Terminal,UAE,open,tungsten,2.3
+2026-01-18,V010,Gulf,in-transit,Hormuz Terminal,UAE,open,aluminum,1.6
+2026-01-18,V011,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,aluminum,3.8
+2026-01-18,V012,Pacific,in-transit,Shanghai Port,China,open,helium,1.2
+2026-01-18,V013,Gulf,docked,Hormuz Terminal,UAE,open,none,2.5
+2026-01-18,V014,Atlantic,docked,Rotterdam,Netherlands,open,helium,1.2
+2026-01-18,V015,Atlantic,in-transit,Rotterdam,Netherlands,open,semiconductor,2.5
+2026-01-18,V016,Atlantic,docked,Rotterdam,Netherlands,open,helium,3.1
+2026-01-18,V017,Pacific,docked,Shanghai Port,China,open,semiconductor,0.3
+2026-01-18,V018,Pacific,in-transit,Shanghai Port,China,open,tungsten,2.4
+2026-01-18,V019,Atlantic,docked,Rotterdam,Netherlands,open,semiconductor,0.7
+2026-01-18,V020,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,semiconductor,0.8
+2026-01-19,V001,Red Sea,docked,Jeddah Port,Saudi Arabia,open,helium,2.3
+2026-01-19,V002,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,none,3.6
+2026-01-19,V003,Gulf,in-transit,Hormuz Terminal,UAE,open,tungsten,2.0
+2026-01-19,V004,Gulf,docked,Hormuz Terminal,UAE,open,aluminum,1.6
+2026-01-19,V005,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,none,0.4
+2026-01-19,V006,Atlantic,docked,Rotterdam,Netherlands,open,tungsten,3.0
+2026-01-19,V007,Pacific,in-transit,Shanghai Port,China,open,tungsten,2.2
+2026-01-19,V008,Pacific,docked,Shanghai Port,China,open,tungsten,0.3
+2026-01-19,V009,Atlantic,docked,Rotterdam,Netherlands,open,tungsten,1.4
+2026-01-19,V010,Atlantic,docked,Rotterdam,Netherlands,open,aluminum,0.7
+2026-01-19,V011,Gulf,docked,Hormuz Terminal,UAE,open,semiconductor,4.0
+2026-01-19,V012,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,none,1.1
+2026-01-19,V013,Atlantic,in-transit,Rotterdam,Netherlands,open,none,1.9
+2026-01-19,V014,Atlantic,docked,Rotterdam,Netherlands,open,semiconductor,1.2
+2026-01-19,V015,Gulf,in-transit,Hormuz Terminal,UAE,open,tungsten,2.9
+2026-01-19,V016,Red Sea,docked,Jeddah Port,Saudi Arabia,open,none,1.3
+2026-01-19,V017,Red Sea,docked,Jeddah Port,Saudi Arabia,open,semiconductor,0.4
+2026-01-19,V018,Red Sea,docked,Jeddah Port,Saudi Arabia,open,aluminum,0.0
+2026-01-19,V019,Gulf,docked,Hormuz Terminal,UAE,open,aluminum,0.1
+2026-01-19,V020,Red Sea,docked,Jeddah Port,Saudi Arabia,open,tungsten,3.3
+2026-01-20,V001,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,none,0.2
+2026-01-20,V002,Pacific,in-transit,Shanghai Port,China,open,none,2.2
+2026-01-20,V003,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,semiconductor,0.3
+2026-01-20,V004,Gulf,docked,Hormuz Terminal,UAE,open,helium,0.9
+2026-01-20,V005,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,helium,0.8
+2026-01-20,V006,Atlantic,in-transit,Rotterdam,Netherlands,open,helium,2.1
+2026-01-20,V007,Pacific,in-transit,Shanghai Port,China,open,semiconductor,2.0
+2026-01-20,V008,Atlantic,docked,Rotterdam,Netherlands,open,tungsten,3.1
+2026-01-20,V009,Red Sea,docked,Jeddah Port,Saudi Arabia,open,none,0.9
+2026-01-20,V010,Atlantic,in-transit,Rotterdam,Netherlands,open,none,3.7
+2026-01-20,V011,Red Sea,docked,Jeddah Port,Saudi Arabia,open,none,1.6
+2026-01-20,V012,Red Sea,docked,Jeddah Port,Saudi Arabia,open,tungsten,2.7
+2026-01-20,V013,Red Sea,docked,Jeddah Port,Saudi Arabia,open,helium,0.7
+2026-01-20,V014,Pacific,in-transit,Shanghai Port,China,open,helium,1.9
+2026-01-20,V015,Atlantic,docked,Rotterdam,Netherlands,open,helium,3.2
+2026-01-20,V016,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,aluminum,2.4
+2026-01-20,V017,Pacific,docked,Shanghai Port,China,open,none,4.0
+2026-01-20,V018,Pacific,in-transit,Shanghai Port,China,open,aluminum,2.2
+2026-01-20,V019,Pacific,in-transit,Shanghai Port,China,open,helium,1.9
+2026-01-20,V020,Atlantic,in-transit,Rotterdam,Netherlands,open,tungsten,0.5
+2026-01-21,V001,Pacific,in-transit,Shanghai Port,China,open,none,3.5
+2026-01-21,V002,Red Sea,docked,Jeddah Port,Saudi Arabia,open,none,2.2
+2026-01-21,V003,Atlantic,docked,Rotterdam,Netherlands,open,semiconductor,1.7
+2026-01-21,V004,Red Sea,docked,Jeddah Port,Saudi Arabia,open,none,3.4
+2026-01-21,V005,Pacific,in-transit,Shanghai Port,China,open,tungsten,3.5
+2026-01-21,V006,Gulf,docked,Hormuz Terminal,UAE,open,semiconductor,0.6
+2026-01-21,V007,Gulf,in-transit,Hormuz Terminal,UAE,open,helium,0.4
+2026-01-21,V008,Red Sea,docked,Jeddah Port,Saudi Arabia,open,semiconductor,2.1
+2026-01-21,V009,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,none,1.0
+2026-01-21,V010,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,none,1.0
+2026-01-21,V011,Pacific,in-transit,Shanghai Port,China,open,none,4.0
+2026-01-21,V012,Pacific,docked,Shanghai Port,China,open,helium,0.9
+2026-01-21,V013,Pacific,docked,Shanghai Port,China,open,helium,3.2
+2026-01-21,V014,Atlantic,docked,Rotterdam,Netherlands,open,semiconductor,1.3
+2026-01-21,V015,Pacific,docked,Shanghai Port,China,open,none,2.2
+2026-01-21,V016,Red Sea,docked,Jeddah Port,Saudi Arabia,open,none,3.1
+2026-01-21,V017,Gulf,in-transit,Hormuz Terminal,UAE,open,semiconductor,3.0
+2026-01-21,V018,Gulf,docked,Hormuz Terminal,UAE,open,tungsten,1.4
+2026-01-21,V019,Gulf,docked,Hormuz Terminal,UAE,open,tungsten,1.7
+2026-01-21,V020,Pacific,docked,Shanghai Port,China,open,helium,2.1
+2026-01-22,V001,Atlantic,in-transit,Rotterdam,Netherlands,open,none,2.6
+2026-01-22,V002,Pacific,in-transit,Shanghai Port,China,open,tungsten,1.9
+2026-01-22,V003,Atlantic,in-transit,Rotterdam,Netherlands,open,tungsten,3.3
+2026-01-22,V004,Gulf,in-transit,Hormuz Terminal,UAE,open,semiconductor,2.1
+2026-01-22,V005,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,aluminum,2.8
+2026-01-22,V006,Atlantic,in-transit,Rotterdam,Netherlands,open,helium,1.1
+2026-01-22,V007,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,semiconductor,2.5
+2026-01-22,V008,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,aluminum,1.1
+2026-01-22,V009,Atlantic,in-transit,Rotterdam,Netherlands,open,none,0.5
+2026-01-22,V010,Pacific,in-transit,Shanghai Port,China,open,tungsten,1.5
+2026-01-22,V011,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,aluminum,3.9
+2026-01-22,V012,Pacific,docked,Shanghai Port,China,open,tungsten,1.0
+2026-01-22,V013,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,tungsten,1.9
+2026-01-22,V014,Atlantic,in-transit,Rotterdam,Netherlands,open,semiconductor,1.9
+2026-01-22,V015,Pacific,in-transit,Shanghai Port,China,open,tungsten,0.5
+2026-01-22,V016,Atlantic,docked,Rotterdam,Netherlands,open,none,2.4
+2026-01-22,V017,Gulf,docked,Hormuz Terminal,UAE,open,helium,2.0
+2026-01-22,V018,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,aluminum,2.7
+2026-01-22,V019,Red Sea,docked,Jeddah Port,Saudi Arabia,open,none,1.6
+2026-01-22,V020,Gulf,in-transit,Hormuz Terminal,UAE,open,semiconductor,1.0
+2026-01-23,V001,Atlantic,in-transit,Rotterdam,Netherlands,open,semiconductor,1.6
+2026-01-23,V002,Pacific,in-transit,Shanghai Port,China,open,tungsten,0.6
+2026-01-23,V003,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,semiconductor,2.5
+2026-01-23,V004,Pacific,in-transit,Shanghai Port,China,open,tungsten,2.3
+2026-01-23,V005,Gulf,docked,Hormuz Terminal,UAE,open,semiconductor,1.0
+2026-01-23,V006,Atlantic,in-transit,Rotterdam,Netherlands,open,semiconductor,0.4
+2026-01-23,V007,Pacific,in-transit,Shanghai Port,China,open,helium,0.7
+2026-01-23,V008,Gulf,in-transit,Hormuz Terminal,UAE,open,aluminum,1.8
+2026-01-23,V009,Red Sea,docked,Jeddah Port,Saudi Arabia,open,helium,0.6
+2026-01-23,V010,Atlantic,in-transit,Rotterdam,Netherlands,open,aluminum,1.1
+2026-01-23,V011,Red Sea,docked,Jeddah Port,Saudi Arabia,open,aluminum,0.2
+2026-01-23,V012,Gulf,in-transit,Hormuz Terminal,UAE,open,none,2.3
+2026-01-23,V013,Gulf,docked,Hormuz Terminal,UAE,open,semiconductor,0.7
+2026-01-23,V014,Red Sea,docked,Jeddah Port,Saudi Arabia,open,semiconductor,2.6
+2026-01-23,V015,Pacific,docked,Shanghai Port,China,open,aluminum,0.4
+2026-01-23,V016,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,helium,1.0
+2026-01-23,V017,Red Sea,docked,Jeddah Port,Saudi Arabia,open,semiconductor,1.0
+2026-01-23,V018,Pacific,docked,Shanghai Port,China,open,helium,0.4
+2026-01-23,V019,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,helium,3.1
+2026-01-23,V020,Gulf,docked,Hormuz Terminal,UAE,open,helium,1.8
+2026-01-24,V001,Atlantic,docked,Rotterdam,Netherlands,open,helium,3.4
+2026-01-24,V002,Atlantic,docked,Rotterdam,Netherlands,open,none,0.9
+2026-01-24,V003,Red Sea,docked,Jeddah Port,Saudi Arabia,open,none,1.9
+2026-01-24,V004,Atlantic,in-transit,Rotterdam,Netherlands,open,tungsten,0.1
+2026-01-24,V005,Atlantic,docked,Rotterdam,Netherlands,open,aluminum,0.4
+2026-01-24,V006,Red Sea,docked,Jeddah Port,Saudi Arabia,open,tungsten,3.1
+2026-01-24,V007,Gulf,docked,Hormuz Terminal,UAE,open,tungsten,3.6
+2026-01-24,V008,Pacific,in-transit,Shanghai Port,China,open,tungsten,2.2
+2026-01-24,V009,Pacific,in-transit,Shanghai Port,China,open,helium,2.5
+2026-01-24,V010,Gulf,docked,Hormuz Terminal,UAE,open,helium,3.3
+2026-01-24,V011,Pacific,docked,Shanghai Port,China,open,none,3.1
+2026-01-24,V012,Red Sea,docked,Jeddah Port,Saudi Arabia,open,none,2.0
+2026-01-24,V013,Pacific,docked,Shanghai Port,China,open,semiconductor,0.4
+2026-01-24,V014,Atlantic,in-transit,Rotterdam,Netherlands,open,helium,0.0
+2026-01-24,V015,Pacific,docked,Shanghai Port,China,open,tungsten,1.9
+2026-01-24,V016,Pacific,in-transit,Shanghai Port,China,open,semiconductor,2.3
+2026-01-24,V017,Pacific,docked,Shanghai Port,China,open,semiconductor,1.5
+2026-01-24,V018,Atlantic,in-transit,Rotterdam,Netherlands,open,none,3.4
+2026-01-24,V019,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,none,3.7
+2026-01-24,V020,Gulf,in-transit,Hormuz Terminal,UAE,open,helium,2.7
+2026-01-25,V001,Gulf,in-transit,Hormuz Terminal,UAE,open,semiconductor,3.7
+2026-01-25,V002,Pacific,docked,Shanghai Port,China,open,none,2.8
+2026-01-25,V003,Pacific,docked,Shanghai Port,China,open,none,0.2
+2026-01-25,V004,Atlantic,docked,Rotterdam,Netherlands,open,none,0.7
+2026-01-25,V005,Atlantic,docked,Rotterdam,Netherlands,open,aluminum,3.4
+2026-01-25,V006,Red Sea,docked,Jeddah Port,Saudi Arabia,open,semiconductor,0.0
+2026-01-25,V007,Red Sea,docked,Jeddah Port,Saudi Arabia,open,helium,1.4
+2026-01-25,V008,Atlantic,docked,Rotterdam,Netherlands,open,aluminum,2.6
+2026-01-25,V009,Gulf,docked,Hormuz Terminal,UAE,open,semiconductor,2.9
+2026-01-25,V010,Gulf,docked,Hormuz Terminal,UAE,open,helium,1.3
+2026-01-25,V011,Pacific,docked,Shanghai Port,China,open,none,2.4
+2026-01-25,V012,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,helium,2.8
+2026-01-25,V013,Atlantic,in-transit,Rotterdam,Netherlands,open,tungsten,0.7
+2026-01-25,V014,Pacific,in-transit,Shanghai Port,China,open,none,3.3
+2026-01-25,V015,Pacific,in-transit,Shanghai Port,China,open,tungsten,2.8
+2026-01-25,V016,Atlantic,docked,Rotterdam,Netherlands,open,tungsten,1.7
+2026-01-25,V017,Atlantic,docked,Rotterdam,Netherlands,open,tungsten,2.1
+2026-01-25,V018,Atlantic,in-transit,Rotterdam,Netherlands,open,helium,2.0
+2026-01-25,V019,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,semiconductor,2.2
+2026-01-25,V020,Atlantic,in-transit,Rotterdam,Netherlands,open,tungsten,1.9
+2026-01-26,V001,Atlantic,in-transit,Rotterdam,Netherlands,open,none,1.0
+2026-01-26,V002,Atlantic,in-transit,Rotterdam,Netherlands,open,aluminum,1.4
+2026-01-26,V003,Atlantic,docked,Rotterdam,Netherlands,open,tungsten,1.3
+2026-01-26,V004,Gulf,docked,Hormuz Terminal,UAE,open,helium,3.4
+2026-01-26,V005,Red Sea,docked,Jeddah Port,Saudi Arabia,open,none,2.6
+2026-01-26,V006,Gulf,docked,Hormuz Terminal,UAE,open,tungsten,0.5
+2026-01-26,V007,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,helium,0.8
+2026-01-26,V008,Red Sea,docked,Jeddah Port,Saudi Arabia,open,helium,3.3
+2026-01-26,V009,Pacific,docked,Shanghai Port,China,open,helium,2.8
+2026-01-26,V010,Red Sea,docked,Jeddah Port,Saudi Arabia,open,tungsten,3.7
+2026-01-26,V011,Pacific,docked,Shanghai Port,China,open,none,0.7
+2026-01-26,V012,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,aluminum,0.8
+2026-01-26,V013,Atlantic,docked,Rotterdam,Netherlands,open,semiconductor,2.1
+2026-01-26,V014,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,helium,0.2
+2026-01-26,V015,Gulf,in-transit,Hormuz Terminal,UAE,open,none,1.4
+2026-01-26,V016,Red Sea,docked,Jeddah Port,Saudi Arabia,open,aluminum,1.3
+2026-01-26,V017,Gulf,docked,Hormuz Terminal,UAE,open,aluminum,2.7
+2026-01-26,V018,Pacific,in-transit,Shanghai Port,China,open,aluminum,0.3
+2026-01-26,V019,Pacific,docked,Shanghai Port,China,open,none,1.5
+2026-01-26,V020,Atlantic,in-transit,Rotterdam,Netherlands,open,tungsten,0.1
+2026-01-27,V001,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,semiconductor,0.0
+2026-01-27,V002,Gulf,docked,Hormuz Terminal,UAE,open,tungsten,2.2
+2026-01-27,V003,Pacific,docked,Shanghai Port,China,open,aluminum,0.5
+2026-01-27,V004,Pacific,docked,Shanghai Port,China,open,semiconductor,2.3
+2026-01-27,V005,Pacific,docked,Shanghai Port,China,open,none,2.6
+2026-01-27,V006,Atlantic,docked,Rotterdam,Netherlands,open,tungsten,1.7
+2026-01-27,V007,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,none,1.6
+2026-01-27,V008,Pacific,docked,Shanghai Port,China,open,helium,0.6
+2026-01-27,V009,Gulf,docked,Hormuz Terminal,UAE,open,semiconductor,0.2
+2026-01-27,V010,Pacific,docked,Shanghai Port,China,open,none,3.1
+2026-01-27,V011,Gulf,docked,Hormuz Terminal,UAE,open,semiconductor,0.0
+2026-01-27,V012,Atlantic,docked,Rotterdam,Netherlands,open,semiconductor,3.8
+2026-01-27,V013,Pacific,docked,Shanghai Port,China,open,tungsten,0.9
+2026-01-27,V014,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,none,1.5
+2026-01-27,V015,Atlantic,in-transit,Rotterdam,Netherlands,open,tungsten,1.6
+2026-01-27,V016,Gulf,docked,Hormuz Terminal,UAE,open,aluminum,3.5
+2026-01-27,V017,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,semiconductor,0.2
+2026-01-27,V018,Gulf,in-transit,Hormuz Terminal,UAE,open,semiconductor,0.8
+2026-01-27,V019,Atlantic,docked,Rotterdam,Netherlands,open,semiconductor,2.0
+2026-01-27,V020,Gulf,in-transit,Hormuz Terminal,UAE,open,tungsten,0.8
+2026-01-28,V001,Gulf,docked,Hormuz Terminal,UAE,open,semiconductor,2.1
+2026-01-28,V002,Gulf,in-transit,Hormuz Terminal,UAE,open,helium,2.9
+2026-01-28,V003,Atlantic,in-transit,Rotterdam,Netherlands,open,helium,1.1
+2026-01-28,V004,Red Sea,docked,Jeddah Port,Saudi Arabia,open,tungsten,3.6
+2026-01-28,V005,Gulf,docked,Hormuz Terminal,UAE,open,none,3.3
+2026-01-28,V006,Gulf,in-transit,Hormuz Terminal,UAE,open,none,1.3
+2026-01-28,V007,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,none,1.9
+2026-01-28,V008,Atlantic,in-transit,Rotterdam,Netherlands,open,aluminum,2.9
+2026-01-28,V009,Gulf,docked,Hormuz Terminal,UAE,open,semiconductor,0.9
+2026-01-28,V010,Pacific,docked,Shanghai Port,China,open,aluminum,1.3
+2026-01-28,V011,Gulf,in-transit,Hormuz Terminal,UAE,open,none,3.8
+2026-01-28,V012,Pacific,in-transit,Shanghai Port,China,open,aluminum,3.5
+2026-01-28,V013,Gulf,in-transit,Hormuz Terminal,UAE,open,none,2.4
+2026-01-28,V014,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,tungsten,1.1
+2026-01-28,V015,Gulf,in-transit,Hormuz Terminal,UAE,open,none,3.2
+2026-01-28,V016,Gulf,in-transit,Hormuz Terminal,UAE,open,tungsten,0.4
+2026-01-28,V017,Pacific,docked,Shanghai Port,China,open,tungsten,3.3
+2026-01-28,V018,Red Sea,docked,Jeddah Port,Saudi Arabia,open,tungsten,3.8
+2026-01-28,V019,Pacific,docked,Shanghai Port,China,open,helium,3.5
+2026-01-28,V020,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,aluminum,3.2
+2026-01-29,V001,Pacific,docked,Shanghai Port,China,open,none,3.8
+2026-01-29,V002,Atlantic,in-transit,Rotterdam,Netherlands,open,helium,0.2
+2026-01-29,V003,Pacific,in-transit,Shanghai Port,China,open,tungsten,2.9
+2026-01-29,V004,Red Sea,docked,Jeddah Port,Saudi Arabia,open,helium,1.8
+2026-01-29,V005,Atlantic,docked,Rotterdam,Netherlands,open,helium,1.2
+2026-01-29,V006,Gulf,docked,Hormuz Terminal,UAE,open,aluminum,0.8
+2026-01-29,V007,Pacific,docked,Shanghai Port,China,open,none,2.8
+2026-01-29,V008,Pacific,docked,Shanghai Port,China,open,semiconductor,1.8
+2026-01-29,V009,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,semiconductor,4.0
+2026-01-29,V010,Atlantic,docked,Rotterdam,Netherlands,open,tungsten,3.1
+2026-01-29,V011,Red Sea,docked,Jeddah Port,Saudi Arabia,open,tungsten,2.7
+2026-01-29,V012,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,none,1.6
+2026-01-29,V013,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,helium,0.7
+2026-01-29,V014,Gulf,docked,Hormuz Terminal,UAE,open,none,2.4
+2026-01-29,V015,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,aluminum,2.8
+2026-01-29,V016,Gulf,docked,Hormuz Terminal,UAE,open,semiconductor,0.5
+2026-01-29,V017,Gulf,in-transit,Hormuz Terminal,UAE,open,semiconductor,1.2
+2026-01-29,V018,Pacific,in-transit,Shanghai Port,China,open,tungsten,1.2
+2026-01-29,V019,Red Sea,docked,Jeddah Port,Saudi Arabia,open,semiconductor,2.9
+2026-01-29,V020,Pacific,in-transit,Shanghai Port,China,open,helium,3.7
+2026-01-30,V001,Pacific,diverted,Shanghai Port,China,open,semiconductor,2.6
+2026-01-30,V002,Pacific,in-transit,Shanghai Port,China,open,helium,3.4
+2026-01-30,V003,Gulf,diverted,Hormuz Terminal,UAE,open,aluminum,1.1
+2026-01-30,V004,Gulf,diverted,Hormuz Terminal,UAE,open,tungsten,1.1
+2026-01-30,V005,Red Sea,diverted,Jeddah Port,Saudi Arabia,open,semiconductor,2.2
+2026-01-30,V006,Pacific,diverted,Shanghai Port,China,open,aluminum,1.8
+2026-01-30,V007,Gulf,in-transit,Hormuz Terminal,UAE,open,aluminum,1.3
+2026-01-30,V008,Gulf,in-transit,Hormuz Terminal,UAE,open,helium,3.4
+2026-01-30,V009,Pacific,in-transit,Shanghai Port,China,open,tungsten,2.4
+2026-01-30,V010,Atlantic,diverted,Rotterdam,Netherlands,open,aluminum,1.8
+2026-01-30,V011,Red Sea,diverted,Jeddah Port,Saudi Arabia,open,helium,3.4
+2026-01-30,V012,Gulf,diverted,Hormuz Terminal,UAE,open,semiconductor,2.3
+2026-01-30,V013,Gulf,in-transit,Hormuz Terminal,UAE,open,aluminum,1.3
+2026-01-30,V014,Pacific,diverted,Shanghai Port,China,open,semiconductor,3.2
+2026-01-30,V015,Gulf,in-transit,Hormuz Terminal,UAE,open,helium,2.2
+2026-01-30,V016,Pacific,in-transit,Shanghai Port,China,open,none,3.6
+2026-01-30,V017,Atlantic,in-transit,Rotterdam,Netherlands,open,helium,1.3
+2026-01-30,V018,Gulf,in-transit,Hormuz Terminal,UAE,open,aluminum,1.3
+2026-01-30,V019,Atlantic,in-transit,Rotterdam,Netherlands,open,aluminum,1.4
+2026-01-30,V020,Atlantic,diverted,Rotterdam,Netherlands,open,aluminum,3.1
+2026-01-31,V001,Atlantic,in-transit,Rotterdam,Netherlands,open,semiconductor,3.7
+2026-01-31,V002,Red Sea,diverted,Jeddah Port,Saudi Arabia,open,none,1.2
+2026-01-31,V003,Atlantic,in-transit,Rotterdam,Netherlands,open,none,3.9
+2026-01-31,V004,Gulf,diverted,Hormuz Terminal,UAE,open,helium,3.2
+2026-01-31,V005,Red Sea,diverted,Jeddah Port,Saudi Arabia,open,aluminum,2.3
+2026-01-31,V006,Pacific,in-transit,Shanghai Port,China,open,aluminum,2.6
+2026-01-31,V007,Gulf,diverted,Hormuz Terminal,UAE,open,none,2.7
+2026-01-31,V008,Pacific,diverted,Shanghai Port,China,open,semiconductor,1.8
+2026-01-31,V009,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,tungsten,3.1
+2026-01-31,V010,Atlantic,in-transit,Rotterdam,Netherlands,open,semiconductor,3.6
+2026-01-31,V011,Gulf,diverted,Hormuz Terminal,UAE,open,aluminum,3.5
+2026-01-31,V012,Pacific,diverted,Shanghai Port,China,open,semiconductor,3.9
+2026-01-31,V013,Pacific,in-transit,Shanghai Port,China,open,none,1.0
+2026-01-31,V014,Atlantic,in-transit,Rotterdam,Netherlands,open,tungsten,2.5
+2026-01-31,V015,Pacific,in-transit,Shanghai Port,China,open,aluminum,1.3
+2026-01-31,V016,Atlantic,in-transit,Rotterdam,Netherlands,open,none,3.1
+2026-01-31,V017,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,aluminum,1.7
+2026-01-31,V018,Pacific,diverted,Shanghai Port,China,open,tungsten,3.8
+2026-01-31,V019,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,none,2.3
+2026-01-31,V020,Pacific,diverted,Shanghai Port,China,open,aluminum,1.3
+2026-02-01,V001,Red Sea,diverted,Jeddah Port,Saudi Arabia,open,semiconductor,2.9
+2026-02-01,V002,Red Sea,diverted,Jeddah Port,Saudi Arabia,open,aluminum,3.8
+2026-02-01,V003,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,helium,1.4
+2026-02-01,V004,Red Sea,diverted,Jeddah Port,Saudi Arabia,open,tungsten,3.3
+2026-02-01,V005,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,tungsten,3.0
+2026-02-01,V006,Red Sea,diverted,Jeddah Port,Saudi Arabia,open,semiconductor,1.5
+2026-02-01,V007,Pacific,diverted,Shanghai Port,China,open,tungsten,3.3
+2026-02-01,V008,Gulf,diverted,Hormuz Terminal,UAE,open,none,1.0
+2026-02-01,V009,Gulf,diverted,Hormuz Terminal,UAE,open,helium,2.9
+2026-02-01,V010,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,semiconductor,1.8
+2026-02-01,V011,Pacific,diverted,Shanghai Port,China,open,tungsten,3.8
+2026-02-01,V012,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,helium,1.9
+2026-02-01,V013,Pacific,diverted,Shanghai Port,China,open,aluminum,1.9
+2026-02-01,V014,Pacific,in-transit,Shanghai Port,China,open,aluminum,1.9
+2026-02-01,V015,Pacific,diverted,Shanghai Port,China,open,helium,1.1
+2026-02-01,V016,Pacific,in-transit,Shanghai Port,China,open,tungsten,3.6
+2026-02-01,V017,Atlantic,diverted,Rotterdam,Netherlands,open,aluminum,1.6
+2026-02-01,V018,Atlantic,in-transit,Rotterdam,Netherlands,open,tungsten,3.3
+2026-02-01,V019,Atlantic,diverted,Rotterdam,Netherlands,open,helium,2.4
+2026-02-01,V020,Pacific,diverted,Shanghai Port,China,open,aluminum,1.6
+2026-02-02,V001,Pacific,in-transit,Shanghai Port,China,open,semiconductor,3.9
+2026-02-02,V002,Red Sea,diverted,Jeddah Port,Saudi Arabia,open,aluminum,1.2
+2026-02-02,V003,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,aluminum,3.3
+2026-02-02,V004,Gulf,in-transit,Hormuz Terminal,UAE,open,none,2.4
+2026-02-02,V005,Gulf,in-transit,Hormuz Terminal,UAE,open,semiconductor,2.3
+2026-02-02,V006,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,none,2.7
+2026-02-02,V007,Atlantic,in-transit,Rotterdam,Netherlands,open,tungsten,2.0
+2026-02-02,V008,Pacific,diverted,Shanghai Port,China,open,tungsten,1.9
+2026-02-02,V009,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,helium,1.1
+2026-02-02,V010,Atlantic,diverted,Rotterdam,Netherlands,open,aluminum,2.6
+2026-02-02,V011,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,tungsten,1.6
+2026-02-02,V012,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,semiconductor,3.1
+2026-02-02,V013,Atlantic,in-transit,Rotterdam,Netherlands,open,helium,3.2
+2026-02-02,V014,Atlantic,in-transit,Rotterdam,Netherlands,open,helium,1.4
+2026-02-02,V015,Pacific,diverted,Shanghai Port,China,open,helium,1.5
+2026-02-02,V016,Gulf,in-transit,Hormuz Terminal,UAE,open,tungsten,3.6
+2026-02-02,V017,Pacific,in-transit,Shanghai Port,China,open,tungsten,1.6
+2026-02-02,V018,Pacific,in-transit,Shanghai Port,China,open,semiconductor,3.0
+2026-02-02,V019,Atlantic,in-transit,Rotterdam,Netherlands,open,none,2.9
+2026-02-02,V020,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,none,1.4
+2026-02-03,V001,Atlantic,diverted,Rotterdam,Netherlands,open,none,1.7
+2026-02-03,V002,Red Sea,diverted,Jeddah Port,Saudi Arabia,open,aluminum,2.9
+2026-02-03,V003,Gulf,diverted,Hormuz Terminal,UAE,open,aluminum,2.3
+2026-02-03,V004,Atlantic,in-transit,Rotterdam,Netherlands,open,aluminum,1.3
+2026-02-03,V005,Gulf,diverted,Hormuz Terminal,UAE,open,none,2.1
+2026-02-03,V006,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,none,3.0
+2026-02-03,V007,Atlantic,in-transit,Rotterdam,Netherlands,open,tungsten,2.7
+2026-02-03,V008,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,helium,3.5
+2026-02-03,V009,Atlantic,diverted,Rotterdam,Netherlands,open,helium,2.9
+2026-02-03,V010,Gulf,diverted,Hormuz Terminal,UAE,open,aluminum,1.5
+2026-02-03,V011,Pacific,diverted,Shanghai Port,China,open,semiconductor,1.4
+2026-02-03,V012,Atlantic,in-transit,Rotterdam,Netherlands,open,none,3.6
+2026-02-03,V013,Gulf,diverted,Hormuz Terminal,UAE,open,aluminum,2.5
+2026-02-03,V014,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,helium,3.3
+2026-02-03,V015,Pacific,in-transit,Shanghai Port,China,open,helium,2.0
+2026-02-03,V016,Red Sea,diverted,Jeddah Port,Saudi Arabia,open,semiconductor,1.1
+2026-02-03,V017,Gulf,in-transit,Hormuz Terminal,UAE,open,tungsten,2.6
+2026-02-03,V018,Atlantic,diverted,Rotterdam,Netherlands,open,none,3.8
+2026-02-03,V019,Atlantic,in-transit,Rotterdam,Netherlands,open,helium,3.4
+2026-02-03,V020,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,aluminum,3.4
+2026-02-04,V001,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,helium,1.0
+2026-02-04,V002,Atlantic,in-transit,Rotterdam,Netherlands,open,none,1.1
+2026-02-04,V003,Atlantic,in-transit,Rotterdam,Netherlands,open,helium,2.1
+2026-02-04,V004,Gulf,in-transit,Hormuz Terminal,UAE,open,none,2.9
+2026-02-04,V005,Pacific,in-transit,Shanghai Port,China,open,semiconductor,1.4
+2026-02-04,V006,Atlantic,in-transit,Rotterdam,Netherlands,open,semiconductor,2.6
+2026-02-04,V007,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,aluminum,3.3
+2026-02-04,V008,Gulf,in-transit,Hormuz Terminal,UAE,open,tungsten,2.8
+2026-02-04,V009,Red Sea,diverted,Jeddah Port,Saudi Arabia,open,semiconductor,1.5
+2026-02-04,V010,Red Sea,diverted,Jeddah Port,Saudi Arabia,open,helium,1.7
+2026-02-04,V011,Pacific,in-transit,Shanghai Port,China,open,tungsten,1.4
+2026-02-04,V012,Pacific,in-transit,Shanghai Port,China,open,tungsten,3.4
+2026-02-04,V013,Atlantic,in-transit,Rotterdam,Netherlands,open,aluminum,1.7
+2026-02-04,V014,Pacific,diverted,Shanghai Port,China,open,tungsten,2.8
+2026-02-04,V015,Pacific,in-transit,Shanghai Port,China,open,tungsten,1.8
+2026-02-04,V016,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,tungsten,1.5
+2026-02-04,V017,Atlantic,in-transit,Rotterdam,Netherlands,open,semiconductor,3.4
+2026-02-04,V018,Atlantic,in-transit,Rotterdam,Netherlands,open,semiconductor,3.0
+2026-02-04,V019,Gulf,in-transit,Hormuz Terminal,UAE,open,helium,3.0
+2026-02-04,V020,Gulf,diverted,Hormuz Terminal,UAE,open,none,2.3
+2026-02-05,V001,Pacific,diverted,Shanghai Port,China,open,none,1.3
+2026-02-05,V002,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,aluminum,1.3
+2026-02-05,V003,Red Sea,diverted,Jeddah Port,Saudi Arabia,open,semiconductor,1.1
+2026-02-05,V004,Atlantic,diverted,Rotterdam,Netherlands,open,tungsten,3.5
+2026-02-05,V005,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,semiconductor,1.3
+2026-02-05,V006,Gulf,diverted,Hormuz Terminal,UAE,open,semiconductor,2.2
+2026-02-05,V007,Gulf,diverted,Hormuz Terminal,UAE,open,tungsten,1.5
+2026-02-05,V008,Pacific,diverted,Shanghai Port,China,open,helium,3.4
+2026-02-05,V009,Gulf,in-transit,Hormuz Terminal,UAE,open,semiconductor,2.9
+2026-02-05,V010,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,tungsten,1.7
+2026-02-05,V011,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,aluminum,3.0
+2026-02-05,V012,Atlantic,in-transit,Rotterdam,Netherlands,open,tungsten,3.5
+2026-02-05,V013,Gulf,diverted,Hormuz Terminal,UAE,open,helium,4.0
+2026-02-05,V014,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,helium,1.1
+2026-02-05,V015,Red Sea,diverted,Jeddah Port,Saudi Arabia,open,none,2.2
+2026-02-05,V016,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,none,3.8
+2026-02-05,V017,Gulf,in-transit,Hormuz Terminal,UAE,open,semiconductor,3.7
+2026-02-05,V018,Pacific,in-transit,Shanghai Port,China,open,aluminum,3.7
+2026-02-05,V019,Pacific,in-transit,Shanghai Port,China,open,semiconductor,3.5
+2026-02-05,V020,Atlantic,in-transit,Rotterdam,Netherlands,open,semiconductor,1.4
+2026-02-06,V001,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,aluminum,3.1
+2026-02-06,V002,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,semiconductor,3.9
+2026-02-06,V003,Pacific,in-transit,Shanghai Port,China,open,semiconductor,1.7
+2026-02-06,V004,Gulf,in-transit,Hormuz Terminal,UAE,open,helium,1.7
+2026-02-06,V005,Red Sea,diverted,Jeddah Port,Saudi Arabia,open,tungsten,2.6
+2026-02-06,V006,Pacific,diverted,Shanghai Port,China,open,tungsten,3.7
+2026-02-06,V007,Gulf,diverted,Hormuz Terminal,UAE,open,semiconductor,2.0
+2026-02-06,V008,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,none,3.0
+2026-02-06,V009,Gulf,diverted,Hormuz Terminal,UAE,open,aluminum,2.8
+2026-02-06,V010,Gulf,diverted,Hormuz Terminal,UAE,open,aluminum,1.1
+2026-02-06,V011,Atlantic,diverted,Rotterdam,Netherlands,open,none,2.9
+2026-02-06,V012,Atlantic,diverted,Rotterdam,Netherlands,open,tungsten,3.5
+2026-02-06,V013,Gulf,in-transit,Hormuz Terminal,UAE,open,aluminum,2.9
+2026-02-06,V014,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,semiconductor,1.0
+2026-02-06,V015,Atlantic,in-transit,Rotterdam,Netherlands,open,aluminum,2.3
+2026-02-06,V016,Red Sea,diverted,Jeddah Port,Saudi Arabia,open,none,2.8
+2026-02-06,V017,Pacific,diverted,Shanghai Port,China,open,semiconductor,3.2
+2026-02-06,V018,Gulf,in-transit,Hormuz Terminal,UAE,open,none,1.6
+2026-02-06,V019,Pacific,in-transit,Shanghai Port,China,open,aluminum,3.2
+2026-02-06,V020,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,aluminum,3.1
+2026-02-07,V001,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,helium,2.9
+2026-02-07,V002,Pacific,diverted,Shanghai Port,China,open,semiconductor,2.6
+2026-02-07,V003,Pacific,in-transit,Shanghai Port,China,open,tungsten,1.1
+2026-02-07,V004,Red Sea,diverted,Jeddah Port,Saudi Arabia,open,tungsten,1.3
+2026-02-07,V005,Gulf,in-transit,Hormuz Terminal,UAE,open,tungsten,2.3
+2026-02-07,V006,Atlantic,diverted,Rotterdam,Netherlands,open,helium,3.0
+2026-02-07,V007,Pacific,in-transit,Shanghai Port,China,open,semiconductor,3.1
+2026-02-07,V008,Gulf,in-transit,Hormuz Terminal,UAE,open,helium,2.1
+2026-02-07,V009,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,aluminum,1.4
+2026-02-07,V010,Gulf,in-transit,Hormuz Terminal,UAE,open,tungsten,2.6
+2026-02-07,V011,Atlantic,diverted,Rotterdam,Netherlands,open,tungsten,3.4
+2026-02-07,V012,Atlantic,in-transit,Rotterdam,Netherlands,open,none,1.7
+2026-02-07,V013,Gulf,in-transit,Hormuz Terminal,UAE,open,semiconductor,2.3
+2026-02-07,V014,Gulf,diverted,Hormuz Terminal,UAE,open,aluminum,3.1
+2026-02-07,V015,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,aluminum,2.9
+2026-02-07,V016,Pacific,diverted,Shanghai Port,China,open,semiconductor,1.9
+2026-02-07,V017,Gulf,in-transit,Hormuz Terminal,UAE,open,helium,2.2
+2026-02-07,V018,Red Sea,diverted,Jeddah Port,Saudi Arabia,open,aluminum,1.5
+2026-02-07,V019,Atlantic,diverted,Rotterdam,Netherlands,open,semiconductor,2.7
+2026-02-07,V020,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,tungsten,2.4
+2026-02-08,V001,Atlantic,in-transit,Rotterdam,Netherlands,open,semiconductor,3.4
+2026-02-08,V002,Gulf,diverted,Hormuz Terminal,UAE,open,none,1.1
+2026-02-08,V003,Atlantic,in-transit,Rotterdam,Netherlands,open,aluminum,2.1
+2026-02-08,V004,Atlantic,diverted,Rotterdam,Netherlands,open,none,2.5
+2026-02-08,V005,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,helium,3.7
+2026-02-08,V006,Atlantic,in-transit,Rotterdam,Netherlands,open,helium,2.1
+2026-02-08,V007,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,semiconductor,3.2
+2026-02-08,V008,Atlantic,diverted,Rotterdam,Netherlands,open,tungsten,2.6
+2026-02-08,V009,Atlantic,diverted,Rotterdam,Netherlands,open,none,3.6
+2026-02-08,V010,Pacific,diverted,Shanghai Port,China,open,semiconductor,1.2
+2026-02-08,V011,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,semiconductor,2.4
+2026-02-08,V012,Atlantic,diverted,Rotterdam,Netherlands,open,none,3.4
+2026-02-08,V013,Gulf,diverted,Hormuz Terminal,UAE,open,aluminum,2.8
+2026-02-08,V014,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,none,2.9
+2026-02-08,V015,Pacific,diverted,Shanghai Port,China,open,semiconductor,2.2
+2026-02-08,V016,Pacific,diverted,Shanghai Port,China,open,aluminum,3.8
+2026-02-08,V017,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,tungsten,3.0
+2026-02-08,V018,Pacific,in-transit,Shanghai Port,China,open,tungsten,3.3
+2026-02-08,V019,Pacific,diverted,Shanghai Port,China,open,aluminum,3.3
+2026-02-08,V020,Atlantic,diverted,Rotterdam,Netherlands,open,helium,3.5
+2026-02-09,V001,Gulf,diverted,Hormuz Terminal,UAE,open,none,2.3
+2026-02-09,V002,Gulf,diverted,Hormuz Terminal,UAE,open,aluminum,1.5
+2026-02-09,V003,Gulf,in-transit,Hormuz Terminal,UAE,open,semiconductor,1.5
+2026-02-09,V004,Red Sea,diverted,Jeddah Port,Saudi Arabia,open,none,1.5
+2026-02-09,V005,Atlantic,in-transit,Rotterdam,Netherlands,open,aluminum,3.8
+2026-02-09,V006,Gulf,diverted,Hormuz Terminal,UAE,open,tungsten,1.3
+2026-02-09,V007,Pacific,in-transit,Shanghai Port,China,open,none,1.3
+2026-02-09,V008,Atlantic,in-transit,Rotterdam,Netherlands,open,semiconductor,3.9
+2026-02-09,V009,Red Sea,diverted,Jeddah Port,Saudi Arabia,open,aluminum,3.8
+2026-02-09,V010,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,semiconductor,2.8
+2026-02-09,V011,Red Sea,diverted,Jeddah Port,Saudi Arabia,open,tungsten,2.5
+2026-02-09,V012,Atlantic,diverted,Rotterdam,Netherlands,open,semiconductor,2.8
+2026-02-09,V013,Pacific,diverted,Shanghai Port,China,open,none,1.9
+2026-02-09,V014,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,aluminum,2.5
+2026-02-09,V015,Gulf,in-transit,Hormuz Terminal,UAE,open,aluminum,1.6
+2026-02-09,V016,Red Sea,diverted,Jeddah Port,Saudi Arabia,open,semiconductor,2.2
+2026-02-09,V017,Red Sea,diverted,Jeddah Port,Saudi Arabia,open,aluminum,1.6
+2026-02-09,V018,Red Sea,diverted,Jeddah Port,Saudi Arabia,open,semiconductor,1.3
+2026-02-09,V019,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,none,1.8
+2026-02-09,V020,Atlantic,in-transit,Rotterdam,Netherlands,open,aluminum,1.0
+2026-02-10,V001,Atlantic,diverted,Rotterdam,Netherlands,open,semiconductor,2.0
+2026-02-10,V002,Pacific,diverted,Shanghai Port,China,open,semiconductor,1.3
+2026-02-10,V003,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,aluminum,3.9
+2026-02-10,V004,Pacific,diverted,Shanghai Port,China,open,semiconductor,3.2
+2026-02-10,V005,Gulf,in-transit,Hormuz Terminal,UAE,open,tungsten,2.0
+2026-02-10,V006,Gulf,in-transit,Hormuz Terminal,UAE,open,aluminum,1.3
+2026-02-10,V007,Atlantic,in-transit,Rotterdam,Netherlands,open,aluminum,1.3
+2026-02-10,V008,Gulf,diverted,Hormuz Terminal,UAE,open,none,3.7
+2026-02-10,V009,Atlantic,diverted,Rotterdam,Netherlands,open,aluminum,2.1
+2026-02-10,V010,Pacific,in-transit,Shanghai Port,China,open,semiconductor,3.3
+2026-02-10,V011,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,aluminum,3.3
+2026-02-10,V012,Red Sea,diverted,Jeddah Port,Saudi Arabia,open,semiconductor,3.0
+2026-02-10,V013,Red Sea,diverted,Jeddah Port,Saudi Arabia,open,semiconductor,1.3
+2026-02-10,V014,Pacific,diverted,Shanghai Port,China,open,tungsten,2.8
+2026-02-10,V015,Atlantic,diverted,Rotterdam,Netherlands,open,tungsten,3.8
+2026-02-10,V016,Pacific,diverted,Shanghai Port,China,open,none,2.0
+2026-02-10,V017,Atlantic,in-transit,Rotterdam,Netherlands,open,aluminum,2.6
+2026-02-10,V018,Gulf,diverted,Hormuz Terminal,UAE,open,helium,1.5
+2026-02-10,V019,Red Sea,diverted,Jeddah Port,Saudi Arabia,open,aluminum,3.9
+2026-02-10,V020,Pacific,in-transit,Shanghai Port,China,open,none,3.6
+2026-02-11,V001,Atlantic,in-transit,Rotterdam,Netherlands,open,helium,1.6
+2026-02-11,V002,Atlantic,diverted,Rotterdam,Netherlands,open,aluminum,1.7
+2026-02-11,V003,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,aluminum,3.0
+2026-02-11,V004,Pacific,diverted,Shanghai Port,China,open,none,1.4
+2026-02-11,V005,Gulf,diverted,Hormuz Terminal,UAE,open,none,2.6
+2026-02-11,V006,Atlantic,in-transit,Rotterdam,Netherlands,open,tungsten,1.2
+2026-02-11,V007,Red Sea,diverted,Jeddah Port,Saudi Arabia,open,semiconductor,1.2
+2026-02-11,V008,Pacific,in-transit,Shanghai Port,China,open,tungsten,3.6
+2026-02-11,V009,Gulf,in-transit,Hormuz Terminal,UAE,open,semiconductor,3.0
+2026-02-11,V010,Pacific,diverted,Shanghai Port,China,open,tungsten,1.2
+2026-02-11,V011,Red Sea,diverted,Jeddah Port,Saudi Arabia,open,aluminum,1.3
+2026-02-11,V012,Pacific,in-transit,Shanghai Port,China,open,helium,3.8
+2026-02-11,V013,Atlantic,in-transit,Rotterdam,Netherlands,open,semiconductor,2.4
+2026-02-11,V014,Gulf,in-transit,Hormuz Terminal,UAE,open,none,3.4
+2026-02-11,V015,Gulf,in-transit,Hormuz Terminal,UAE,open,semiconductor,2.8
+2026-02-11,V016,Pacific,diverted,Shanghai Port,China,open,tungsten,2.5
+2026-02-11,V017,Atlantic,in-transit,Rotterdam,Netherlands,open,helium,1.4
+2026-02-11,V018,Gulf,in-transit,Hormuz Terminal,UAE,open,none,1.5
+2026-02-11,V019,Pacific,diverted,Shanghai Port,China,open,tungsten,1.1
+2026-02-11,V020,Gulf,diverted,Hormuz Terminal,UAE,open,helium,1.7
+2026-02-12,V001,Atlantic,diverted,Rotterdam,Netherlands,open,none,2.1
+2026-02-12,V002,Red Sea,diverted,Jeddah Port,Saudi Arabia,open,helium,2.8
+2026-02-12,V003,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,tungsten,1.1
+2026-02-12,V004,Pacific,diverted,Shanghai Port,China,open,helium,2.5
+2026-02-12,V005,Pacific,in-transit,Shanghai Port,China,open,aluminum,1.1
+2026-02-12,V006,Red Sea,diverted,Jeddah Port,Saudi Arabia,open,semiconductor,3.0
+2026-02-12,V007,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,semiconductor,2.6
+2026-02-12,V008,Gulf,in-transit,Hormuz Terminal,UAE,open,none,3.9
+2026-02-12,V009,Atlantic,diverted,Rotterdam,Netherlands,open,aluminum,2.8
+2026-02-12,V010,Red Sea,diverted,Jeddah Port,Saudi Arabia,open,tungsten,3.1
+2026-02-12,V011,Atlantic,diverted,Rotterdam,Netherlands,open,helium,3.9
+2026-02-12,V012,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,none,3.2
+2026-02-12,V013,Atlantic,in-transit,Rotterdam,Netherlands,open,helium,3.3
+2026-02-12,V014,Pacific,diverted,Shanghai Port,China,open,semiconductor,2.6
+2026-02-12,V015,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,helium,3.8
+2026-02-12,V016,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,tungsten,1.2
+2026-02-12,V017,Atlantic,diverted,Rotterdam,Netherlands,open,tungsten,1.6
+2026-02-12,V018,Gulf,diverted,Hormuz Terminal,UAE,open,semiconductor,1.1
+2026-02-12,V019,Pacific,diverted,Shanghai Port,China,open,none,2.9
+2026-02-12,V020,Atlantic,diverted,Rotterdam,Netherlands,open,tungsten,1.6
+2026-02-13,V001,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,semiconductor,2.7
+2026-02-13,V002,Gulf,diverted,Hormuz Terminal,UAE,open,aluminum,2.9
+2026-02-13,V003,Red Sea,diverted,Jeddah Port,Saudi Arabia,open,aluminum,2.9
+2026-02-13,V004,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,semiconductor,3.6
+2026-02-13,V005,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,none,1.2
+2026-02-13,V006,Pacific,in-transit,Shanghai Port,China,open,semiconductor,1.4
+2026-02-13,V007,Gulf,in-transit,Hormuz Terminal,UAE,open,aluminum,4.0
+2026-02-13,V008,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,tungsten,1.1
+2026-02-13,V009,Red Sea,diverted,Jeddah Port,Saudi Arabia,open,tungsten,1.8
+2026-02-13,V010,Pacific,in-transit,Shanghai Port,China,open,helium,1.2
+2026-02-13,V011,Gulf,in-transit,Hormuz Terminal,UAE,open,aluminum,3.7
+2026-02-13,V012,Atlantic,in-transit,Rotterdam,Netherlands,open,aluminum,3.3
+2026-02-13,V013,Pacific,diverted,Shanghai Port,China,open,helium,2.3
+2026-02-13,V014,Atlantic,in-transit,Rotterdam,Netherlands,open,none,2.2
+2026-02-13,V015,Atlantic,in-transit,Rotterdam,Netherlands,open,semiconductor,2.8
+2026-02-13,V016,Atlantic,in-transit,Rotterdam,Netherlands,open,helium,3.2
+2026-02-13,V017,Pacific,in-transit,Shanghai Port,China,open,helium,1.2
+2026-02-13,V018,Gulf,in-transit,Hormuz Terminal,UAE,open,aluminum,1.2
+2026-02-13,V019,Atlantic,in-transit,Rotterdam,Netherlands,open,helium,3.2
+2026-02-13,V020,Atlantic,in-transit,Rotterdam,Netherlands,open,semiconductor,3.1
+2026-02-14,V001,Red Sea,docked,Jeddah Port,Saudi Arabia,open,none,0.1
+2026-02-14,V002,Red Sea,docked,Jeddah Port,Saudi Arabia,open,aluminum,1.4
+2026-02-14,V003,Red Sea,docked,Jeddah Port,Saudi Arabia,open,none,3.3
+2026-02-14,V004,Pacific,docked,Shanghai Port,China,open,aluminum,2.2
+2026-02-14,V005,Gulf,stranded,Hormuz Terminal,UAE,closed,tungsten,9.5
+2026-02-14,V006,Gulf,stranded,Hormuz Terminal,UAE,closed,helium,9.5
+2026-02-14,V007,Gulf,stranded,Hormuz Terminal,UAE,closed,helium,8.8
+2026-02-14,V008,Pacific,in-transit,Shanghai Port,China,open,semiconductor,0.1
+2026-02-14,V009,Atlantic,in-transit,Rotterdam,Netherlands,open,none,0.2
+2026-02-14,V010,Atlantic,docked,Rotterdam,Netherlands,open,aluminum,2.9
+2026-02-14,V011,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,semiconductor,2.0
+2026-02-14,V012,Pacific,in-transit,Shanghai Port,China,open,aluminum,3.3
+2026-02-14,V013,Pacific,in-transit,Shanghai Port,China,open,aluminum,3.5
+2026-02-14,V014,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,aluminum,6.6
+2026-02-14,V015,Red Sea,docked,Jeddah Port,Saudi Arabia,open,semiconductor,1.8
+2026-02-14,V016,Atlantic,in-transit,Rotterdam,Netherlands,open,tungsten,2.1
+2026-02-14,V017,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,aluminum,6.0
+2026-02-14,V018,Atlantic,in-transit,Rotterdam,Netherlands,open,tungsten,0.3
+2026-02-14,V019,Red Sea,docked,Jeddah Port,Saudi Arabia,open,aluminum,1.2
+2026-02-14,V020,Pacific,in-transit,Shanghai Port,China,open,tungsten,0.0
+2026-02-15,V001,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,helium,6.9
+2026-02-15,V002,Pacific,in-transit,Shanghai Port,China,open,aluminum,0.5
+2026-02-15,V003,Pacific,in-transit,Shanghai Port,China,open,none,1.9
+2026-02-15,V004,Pacific,in-transit,Shanghai Port,China,open,semiconductor,1.7
+2026-02-15,V005,Pacific,in-transit,Shanghai Port,China,open,aluminum,0.4
+2026-02-15,V006,Atlantic,in-transit,Rotterdam,Netherlands,open,aluminum,3.9
+2026-02-15,V007,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,aluminum,7.1
+2026-02-15,V008,Pacific,docked,Shanghai Port,China,open,tungsten,1.4
+2026-02-15,V009,Red Sea,docked,Jeddah Port,Saudi Arabia,open,helium,0.3
+2026-02-15,V010,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,tungsten,6.8
+2026-02-15,V011,Pacific,in-transit,Shanghai Port,China,open,aluminum,3.8
+2026-02-15,V012,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,helium,6.6
+2026-02-15,V013,Pacific,in-transit,Shanghai Port,China,open,helium,3.1
+2026-02-15,V014,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,helium,6.4
+2026-02-15,V015,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,semiconductor,3.5
+2026-02-15,V016,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,tungsten,6.1
+2026-02-15,V017,Red Sea,docked,Jeddah Port,Saudi Arabia,open,helium,0.1
+2026-02-15,V018,Pacific,in-transit,Shanghai Port,China,open,semiconductor,2.8
+2026-02-15,V019,Pacific,docked,Shanghai Port,China,open,helium,3.1
+2026-02-15,V020,Pacific,in-transit,Shanghai Port,China,open,none,0.4
+2026-02-16,V001,Pacific,docked,Shanghai Port,China,open,semiconductor,3.2
+2026-02-16,V002,Red Sea,docked,Jeddah Port,Saudi Arabia,open,semiconductor,1.4
+2026-02-16,V003,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,aluminum,7.2
+2026-02-16,V004,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,helium,1.6
+2026-02-16,V005,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,semiconductor,3.7
+2026-02-16,V006,Pacific,docked,Shanghai Port,China,open,semiconductor,3.2
+2026-02-16,V007,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,helium,7.4
+2026-02-16,V008,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,aluminum,2.7
+2026-02-16,V009,Atlantic,docked,Rotterdam,Netherlands,open,aluminum,1.8
+2026-02-16,V010,Atlantic,in-transit,Rotterdam,Netherlands,open,aluminum,2.5
+2026-02-16,V011,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,none,2.8
+2026-02-16,V012,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,helium,3.0
+2026-02-16,V013,Atlantic,docked,Rotterdam,Netherlands,open,aluminum,0.9
+2026-02-16,V014,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,aluminum,6.7
+2026-02-16,V015,Pacific,docked,Shanghai Port,China,open,semiconductor,3.5
+2026-02-16,V016,Atlantic,docked,Rotterdam,Netherlands,open,semiconductor,1.5
+2026-02-16,V017,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,helium,7.4
+2026-02-16,V018,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,aluminum,3.2
+2026-02-16,V019,Red Sea,docked,Jeddah Port,Saudi Arabia,open,tungsten,3.7
+2026-02-16,V020,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,none,3.4
+2026-02-17,V001,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,tungsten,1.3
+2026-02-17,V002,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,aluminum,6.6
+2026-02-17,V003,Pacific,docked,Shanghai Port,China,open,tungsten,3.0
+2026-02-17,V004,Pacific,docked,Shanghai Port,China,open,semiconductor,0.6
+2026-02-17,V005,Atlantic,in-transit,Rotterdam,Netherlands,open,semiconductor,1.8
+2026-02-17,V006,Atlantic,in-transit,Rotterdam,Netherlands,open,aluminum,0.3
+2026-02-17,V007,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,helium,0.6
+2026-02-17,V008,Pacific,in-transit,Shanghai Port,China,open,aluminum,2.4
+2026-02-17,V009,Pacific,in-transit,Shanghai Port,China,open,aluminum,0.8
+2026-02-17,V010,Pacific,in-transit,Shanghai Port,China,open,semiconductor,3.9
+2026-02-17,V011,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,helium,6.2
+2026-02-17,V012,Red Sea,docked,Jeddah Port,Saudi Arabia,open,none,0.8
+2026-02-17,V013,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,none,3.2
+2026-02-17,V014,Red Sea,docked,Jeddah Port,Saudi Arabia,open,semiconductor,0.6
+2026-02-17,V015,Red Sea,docked,Jeddah Port,Saudi Arabia,open,aluminum,0.4
+2026-02-17,V016,Atlantic,in-transit,Rotterdam,Netherlands,open,none,0.6
+2026-02-17,V017,Pacific,in-transit,Shanghai Port,China,open,semiconductor,3.4
+2026-02-17,V018,Red Sea,docked,Jeddah Port,Saudi Arabia,open,aluminum,1.6
+2026-02-17,V019,Red Sea,docked,Jeddah Port,Saudi Arabia,open,helium,3.5
+2026-02-17,V020,Pacific,in-transit,Shanghai Port,China,open,tungsten,3.5
+2026-02-18,V001,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,none,3.8
+2026-02-18,V002,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,aluminum,3.5
+2026-02-18,V003,Pacific,in-transit,Shanghai Port,China,open,helium,0.1
+2026-02-18,V004,Pacific,in-transit,Shanghai Port,China,open,helium,0.0
+2026-02-18,V005,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,tungsten,7.0
+2026-02-18,V006,Red Sea,docked,Jeddah Port,Saudi Arabia,open,helium,3.2
+2026-02-18,V007,Pacific,docked,Shanghai Port,China,open,aluminum,3.8
+2026-02-18,V008,Pacific,docked,Shanghai Port,China,open,helium,2.7
+2026-02-18,V009,Atlantic,in-transit,Rotterdam,Netherlands,open,tungsten,2.8
+2026-02-18,V010,Pacific,in-transit,Shanghai Port,China,open,none,0.0
+2026-02-18,V011,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,helium,6.6
+2026-02-18,V012,Red Sea,docked,Jeddah Port,Saudi Arabia,open,helium,3.1
+2026-02-18,V013,Pacific,in-transit,Shanghai Port,China,open,semiconductor,3.0
+2026-02-18,V014,Red Sea,docked,Jeddah Port,Saudi Arabia,open,semiconductor,3.5
+2026-02-18,V015,Red Sea,docked,Jeddah Port,Saudi Arabia,open,semiconductor,3.5
+2026-02-18,V016,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,tungsten,7.1
+2026-02-18,V017,Red Sea,docked,Jeddah Port,Saudi Arabia,open,aluminum,3.7
+2026-02-18,V018,Red Sea,docked,Jeddah Port,Saudi Arabia,open,tungsten,0.0
+2026-02-18,V019,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,tungsten,6.3
+2026-02-18,V020,Red Sea,docked,Jeddah Port,Saudi Arabia,open,tungsten,2.3
+2026-02-19,V001,Pacific,docked,Shanghai Port,China,open,helium,0.9
+2026-02-19,V002,Pacific,docked,Shanghai Port,China,open,semiconductor,1.8
+2026-02-19,V003,Atlantic,docked,Rotterdam,Netherlands,open,tungsten,3.3
+2026-02-19,V004,Atlantic,docked,Rotterdam,Netherlands,open,semiconductor,1.0
+2026-02-19,V005,Pacific,in-transit,Shanghai Port,China,open,helium,2.0
+2026-02-19,V006,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,aluminum,7.1
+2026-02-19,V007,Atlantic,in-transit,Rotterdam,Netherlands,open,aluminum,1.9
+2026-02-19,V008,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,aluminum,6.5
+2026-02-19,V009,Pacific,in-transit,Shanghai Port,China,open,aluminum,0.8
+2026-02-19,V010,Atlantic,docked,Rotterdam,Netherlands,open,semiconductor,2.6
+2026-02-19,V011,Red Sea,docked,Jeddah Port,Saudi Arabia,open,helium,3.0
+2026-02-19,V012,Atlantic,in-transit,Rotterdam,Netherlands,open,semiconductor,2.1
+2026-02-19,V013,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,tungsten,6.4
+2026-02-19,V014,Red Sea,docked,Jeddah Port,Saudi Arabia,open,tungsten,1.7
+2026-02-19,V015,Pacific,docked,Shanghai Port,China,open,semiconductor,0.7
+2026-02-19,V016,Pacific,docked,Shanghai Port,China,open,helium,3.4
+2026-02-19,V017,Atlantic,docked,Rotterdam,Netherlands,open,aluminum,1.3
+2026-02-19,V018,Red Sea,docked,Jeddah Port,Saudi Arabia,open,aluminum,2.2
+2026-02-19,V019,Pacific,in-transit,Shanghai Port,China,open,none,0.9
+2026-02-19,V020,Pacific,in-transit,Shanghai Port,China,open,aluminum,3.1
+2026-02-20,V001,Atlantic,in-transit,Rotterdam,Netherlands,open,none,2.6
+2026-02-20,V002,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,helium,6.8
+2026-02-20,V003,Pacific,docked,Shanghai Port,China,open,semiconductor,2.7
+2026-02-20,V004,Pacific,in-transit,Shanghai Port,China,open,tungsten,1.2
+2026-02-20,V005,Red Sea,docked,Jeddah Port,Saudi Arabia,open,semiconductor,0.3
+2026-02-20,V006,Pacific,in-transit,Shanghai Port,China,open,none,1.8
+2026-02-20,V007,Red Sea,docked,Jeddah Port,Saudi Arabia,open,none,1.5
+2026-02-20,V008,Atlantic,in-transit,Rotterdam,Netherlands,open,tungsten,1.1
+2026-02-20,V009,Pacific,docked,Shanghai Port,China,open,aluminum,4.0
+2026-02-20,V010,Pacific,docked,Shanghai Port,China,open,helium,0.9
+2026-02-20,V011,Atlantic,docked,Rotterdam,Netherlands,open,aluminum,2.4
+2026-02-20,V012,Pacific,in-transit,Shanghai Port,China,open,tungsten,3.0
+2026-02-20,V013,Atlantic,docked,Rotterdam,Netherlands,open,aluminum,2.3
+2026-02-20,V014,Pacific,docked,Shanghai Port,China,open,helium,0.1
+2026-02-20,V015,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,tungsten,1.1
+2026-02-20,V016,Atlantic,in-transit,Rotterdam,Netherlands,open,helium,1.3
+2026-02-20,V017,Pacific,in-transit,Shanghai Port,China,open,tungsten,1.3
+2026-02-20,V018,Red Sea,docked,Jeddah Port,Saudi Arabia,open,helium,0.8
+2026-02-20,V019,Red Sea,docked,Jeddah Port,Saudi Arabia,open,helium,3.5
+2026-02-20,V020,Pacific,docked,Shanghai Port,China,open,tungsten,3.2
+2026-02-21,V001,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,aluminum,7.0
+2026-02-21,V002,Pacific,in-transit,Shanghai Port,China,open,helium,1.2
+2026-02-21,V003,Atlantic,docked,Rotterdam,Netherlands,open,aluminum,2.0
+2026-02-21,V004,Red Sea,docked,Jeddah Port,Saudi Arabia,open,helium,1.8
+2026-02-21,V005,Red Sea,docked,Jeddah Port,Saudi Arabia,open,semiconductor,0.4
+2026-02-21,V006,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,helium,1.2
+2026-02-21,V007,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,tungsten,2.2
+2026-02-21,V008,Atlantic,in-transit,Rotterdam,Netherlands,open,tungsten,2.2
+2026-02-21,V009,Atlantic,in-transit,Rotterdam,Netherlands,open,aluminum,2.5
+2026-02-21,V010,Atlantic,docked,Rotterdam,Netherlands,open,semiconductor,0.2
+2026-02-21,V011,Pacific,in-transit,Shanghai Port,China,open,semiconductor,0.8
+2026-02-21,V012,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,aluminum,6.6
+2026-02-21,V013,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,aluminum,6.6
+2026-02-21,V014,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,helium,7.0
+2026-02-21,V015,Red Sea,docked,Jeddah Port,Saudi Arabia,open,aluminum,0.9
+2026-02-21,V016,Atlantic,in-transit,Rotterdam,Netherlands,open,helium,3.3
+2026-02-21,V017,Pacific,in-transit,Shanghai Port,China,open,aluminum,1.2
+2026-02-21,V018,Atlantic,in-transit,Rotterdam,Netherlands,open,aluminum,2.7
+2026-02-21,V019,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,helium,7.1
+2026-02-21,V020,Red Sea,docked,Jeddah Port,Saudi Arabia,open,aluminum,2.9
+2026-02-22,V001,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,helium,2.8
+2026-02-22,V002,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,tungsten,2.2
+2026-02-22,V003,Pacific,in-transit,Shanghai Port,China,open,tungsten,1.2
+2026-02-22,V004,Red Sea,docked,Jeddah Port,Saudi Arabia,open,tungsten,2.2
+2026-02-22,V005,Atlantic,in-transit,Rotterdam,Netherlands,open,semiconductor,0.1
+2026-02-22,V006,Atlantic,in-transit,Rotterdam,Netherlands,open,aluminum,3.7
+2026-02-22,V007,Atlantic,in-transit,Rotterdam,Netherlands,open,none,1.3
+2026-02-22,V008,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,aluminum,7.3
+2026-02-22,V009,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,aluminum,7.4
+2026-02-22,V010,Atlantic,docked,Rotterdam,Netherlands,open,none,0.2
+2026-02-22,V011,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,helium,6.6
+2026-02-22,V012,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,semiconductor,3.5
+2026-02-22,V013,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,tungsten,1.6
+2026-02-22,V014,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,aluminum,7.3
+2026-02-22,V015,Atlantic,docked,Rotterdam,Netherlands,open,helium,0.3
+2026-02-22,V016,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,tungsten,7.2
+2026-02-22,V017,Pacific,in-transit,Shanghai Port,China,open,none,2.0
+2026-02-22,V018,Pacific,in-transit,Shanghai Port,China,open,helium,3.4
+2026-02-22,V019,Red Sea,docked,Jeddah Port,Saudi Arabia,open,semiconductor,2.3
+2026-02-22,V020,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,helium,7.7
+2026-02-23,V001,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,tungsten,6.7
+2026-02-23,V002,Atlantic,docked,Rotterdam,Netherlands,open,semiconductor,0.8
+2026-02-23,V003,Red Sea,docked,Jeddah Port,Saudi Arabia,open,helium,1.7
+2026-02-23,V004,Pacific,in-transit,Shanghai Port,China,open,tungsten,1.2
+2026-02-23,V005,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,helium,6.6
+2026-02-23,V006,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,tungsten,1.8
+2026-02-23,V007,Atlantic,in-transit,Rotterdam,Netherlands,open,semiconductor,1.3
+2026-02-23,V008,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,tungsten,7.0
+2026-02-23,V009,Pacific,docked,Shanghai Port,China,open,tungsten,0.1
+2026-02-23,V010,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,tungsten,7.8
+2026-02-23,V011,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,aluminum,7.3
+2026-02-23,V012,Pacific,in-transit,Shanghai Port,China,open,tungsten,0.5
+2026-02-23,V013,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,tungsten,6.5
+2026-02-23,V014,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,helium,3.7
+2026-02-23,V015,Red Sea,docked,Jeddah Port,Saudi Arabia,open,none,1.9
+2026-02-23,V016,Atlantic,docked,Rotterdam,Netherlands,open,semiconductor,1.5
+2026-02-23,V017,Red Sea,docked,Jeddah Port,Saudi Arabia,open,tungsten,3.3
+2026-02-23,V018,Pacific,in-transit,Shanghai Port,China,open,tungsten,2.2
+2026-02-23,V019,Red Sea,docked,Jeddah Port,Saudi Arabia,open,none,3.6
+2026-02-23,V020,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,helium,1.4
+2026-02-24,V001,Atlantic,docked,Rotterdam,Netherlands,open,none,3.4
+2026-02-24,V002,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,helium,6.0
+2026-02-24,V003,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,helium,0.7
+2026-02-24,V004,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,helium,7.0
+2026-02-24,V005,Atlantic,docked,Rotterdam,Netherlands,open,none,0.9
+2026-02-24,V006,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,none,0.2
+2026-02-24,V007,Pacific,in-transit,Shanghai Port,China,open,none,0.6
+2026-02-24,V008,Atlantic,docked,Rotterdam,Netherlands,open,aluminum,3.8
+2026-02-24,V009,Atlantic,in-transit,Rotterdam,Netherlands,open,helium,1.3
+2026-02-24,V010,Atlantic,docked,Rotterdam,Netherlands,open,semiconductor,1.3
+2026-02-24,V011,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,none,2.5
+2026-02-24,V012,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,tungsten,6.2
+2026-02-24,V013,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,none,0.9
+2026-02-24,V014,Atlantic,in-transit,Rotterdam,Netherlands,open,helium,0.8
+2026-02-24,V015,Atlantic,docked,Rotterdam,Netherlands,open,tungsten,1.5
+2026-02-24,V016,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,helium,6.6
+2026-02-24,V017,Atlantic,docked,Rotterdam,Netherlands,open,none,3.1
+2026-02-24,V018,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,helium,6.9
+2026-02-24,V019,Atlantic,docked,Rotterdam,Netherlands,open,aluminum,3.9
+2026-02-24,V020,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,aluminum,6.4
+2026-02-25,V001,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,aluminum,0.5
+2026-02-25,V002,Atlantic,in-transit,Rotterdam,Netherlands,open,tungsten,1.3
+2026-02-25,V003,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,tungsten,6.1
+2026-02-25,V004,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,helium,7.4
+2026-02-25,V005,Atlantic,docked,Rotterdam,Netherlands,open,helium,3.5
+2026-02-25,V006,Atlantic,in-transit,Rotterdam,Netherlands,open,tungsten,4.0
+2026-02-25,V007,Atlantic,in-transit,Rotterdam,Netherlands,open,helium,1.4
+2026-02-25,V008,Pacific,docked,Shanghai Port,China,open,tungsten,0.8
+2026-02-25,V009,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,helium,6.6
+2026-02-25,V010,Pacific,in-transit,Shanghai Port,China,open,tungsten,2.4
+2026-02-25,V011,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,tungsten,7.4
+2026-02-25,V012,Atlantic,docked,Rotterdam,Netherlands,open,tungsten,3.5
+2026-02-25,V013,Pacific,docked,Shanghai Port,China,open,aluminum,0.3
+2026-02-25,V014,Pacific,docked,Shanghai Port,China,open,none,3.8
+2026-02-25,V015,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,aluminum,2.6
+2026-02-25,V016,Pacific,in-transit,Shanghai Port,China,open,semiconductor,0.3
+2026-02-25,V017,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,tungsten,6.1
+2026-02-25,V018,Atlantic,docked,Rotterdam,Netherlands,open,semiconductor,2.5
+2026-02-25,V019,Pacific,docked,Shanghai Port,China,open,none,2.4
+2026-02-25,V020,Atlantic,docked,Rotterdam,Netherlands,open,none,0.3
+2026-02-26,V001,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,tungsten,3.3
+2026-02-26,V002,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,none,1.4
+2026-02-26,V003,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,tungsten,7.2
+2026-02-26,V004,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,helium,6.9
+2026-02-26,V005,Atlantic,in-transit,Rotterdam,Netherlands,open,aluminum,1.3
+2026-02-26,V006,Atlantic,in-transit,Rotterdam,Netherlands,open,none,0.3
+2026-02-26,V007,Pacific,docked,Shanghai Port,China,open,none,1.4
+2026-02-26,V008,Atlantic,docked,Rotterdam,Netherlands,open,aluminum,1.8
+2026-02-26,V009,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,tungsten,6.2
+2026-02-26,V010,Atlantic,in-transit,Rotterdam,Netherlands,open,semiconductor,3.4
+2026-02-26,V011,Red Sea,docked,Jeddah Port,Saudi Arabia,open,tungsten,0.6
+2026-02-26,V012,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,tungsten,7.0
+2026-02-26,V013,Atlantic,in-transit,Rotterdam,Netherlands,open,aluminum,2.8
+2026-02-26,V014,Atlantic,docked,Rotterdam,Netherlands,open,none,2.0
+2026-02-26,V015,Atlantic,docked,Rotterdam,Netherlands,open,none,1.1
+2026-02-26,V016,Pacific,in-transit,Shanghai Port,China,open,none,1.3
+2026-02-26,V017,Red Sea,docked,Jeddah Port,Saudi Arabia,open,tungsten,1.2
+2026-02-26,V018,Atlantic,in-transit,Rotterdam,Netherlands,open,semiconductor,2.2
+2026-02-26,V019,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,aluminum,0.4
+2026-02-26,V020,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,helium,0.3
+2026-02-27,V001,Pacific,docked,Shanghai Port,China,open,helium,1.0
+2026-02-27,V002,Atlantic,docked,Rotterdam,Netherlands,open,semiconductor,3.1
+2026-02-27,V003,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,none,0.6
+2026-02-27,V004,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,helium,6.1
+2026-02-27,V005,Atlantic,docked,Rotterdam,Netherlands,open,helium,2.3
+2026-02-27,V006,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,semiconductor,0.7
+2026-02-27,V007,Atlantic,in-transit,Rotterdam,Netherlands,open,none,0.3
+2026-02-27,V008,Pacific,docked,Shanghai Port,China,open,aluminum,2.0
+2026-02-27,V009,Red Sea,docked,Jeddah Port,Saudi Arabia,open,aluminum,1.3
+2026-02-27,V010,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,aluminum,7.6
+2026-02-27,V011,Pacific,docked,Shanghai Port,China,open,aluminum,0.7
+2026-02-27,V012,Pacific,in-transit,Shanghai Port,China,open,tungsten,2.2
+2026-02-27,V013,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,aluminum,6.6
+2026-02-27,V014,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,tungsten,0.4
+2026-02-27,V015,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,tungsten,2.0
+2026-02-27,V016,Atlantic,in-transit,Rotterdam,Netherlands,open,helium,1.4
+2026-02-27,V017,Atlantic,docked,Rotterdam,Netherlands,open,helium,3.9
+2026-02-27,V018,Atlantic,in-transit,Rotterdam,Netherlands,open,aluminum,0.9
+2026-02-27,V019,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,aluminum,7.0
+2026-02-27,V020,Pacific,in-transit,Shanghai Port,China,open,none,1.0
+2026-02-28,V001,Red Sea,docked,Jeddah Port,Saudi Arabia,open,helium,0.9
+2026-02-28,V002,Atlantic,docked,Rotterdam,Netherlands,open,none,2.9
+2026-02-28,V003,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,tungsten,7.1
+2026-02-28,V004,Atlantic,in-transit,Rotterdam,Netherlands,open,helium,3.2
+2026-02-28,V005,Pacific,in-transit,Shanghai Port,China,open,semiconductor,3.2
+2026-02-28,V006,Red Sea,docked,Jeddah Port,Saudi Arabia,open,helium,1.1
+2026-02-28,V007,Pacific,in-transit,Shanghai Port,China,open,helium,2.9
+2026-02-28,V008,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,none,3.7
+2026-02-28,V009,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,helium,6.4
+2026-02-28,V010,Atlantic,docked,Rotterdam,Netherlands,open,helium,3.8
+2026-02-28,V011,Atlantic,in-transit,Rotterdam,Netherlands,open,tungsten,2.7
+2026-02-28,V012,Red Sea,docked,Jeddah Port,Saudi Arabia,open,helium,0.3
+2026-02-28,V013,Atlantic,docked,Rotterdam,Netherlands,open,helium,3.0
+2026-02-28,V014,Atlantic,docked,Rotterdam,Netherlands,open,helium,0.8
+2026-02-28,V015,Red Sea,docked,Jeddah Port,Saudi Arabia,open,aluminum,1.7
+2026-02-28,V016,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,helium,7.7
+2026-02-28,V017,Atlantic,docked,Rotterdam,Netherlands,open,none,0.4
+2026-02-28,V018,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,none,2.0
+2026-02-28,V019,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,helium,2.4
+2026-02-28,V020,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,none,0.5
+2026-03-01,V001,Atlantic,docked,Rotterdam,Netherlands,open,none,0.1
+2026-03-01,V002,Pacific,in-transit,Shanghai Port,China,open,tungsten,1.0
+2026-03-01,V003,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,tungsten,1.0
+2026-03-01,V004,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,tungsten,6.3
+2026-03-01,V005,Pacific,in-transit,Shanghai Port,China,open,tungsten,2.1
+2026-03-01,V006,Atlantic,docked,Rotterdam,Netherlands,open,tungsten,2.4
+2026-03-01,V007,Pacific,in-transit,Shanghai Port,China,open,tungsten,1.4
+2026-03-01,V008,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,aluminum,6.9
+2026-03-01,V009,Pacific,in-transit,Shanghai Port,China,open,tungsten,1.3
+2026-03-01,V010,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,aluminum,1.6
+2026-03-01,V011,Pacific,in-transit,Shanghai Port,China,open,helium,2.9
+2026-03-01,V012,Red Sea,docked,Jeddah Port,Saudi Arabia,open,none,3.1
+2026-03-01,V013,Pacific,docked,Shanghai Port,China,open,aluminum,1.8
+2026-03-01,V014,Atlantic,in-transit,Rotterdam,Netherlands,open,aluminum,2.1
+2026-03-01,V015,Atlantic,in-transit,Rotterdam,Netherlands,open,semiconductor,0.2
+2026-03-01,V016,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,aluminum,7.0
+2026-03-01,V017,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,tungsten,7.0
+2026-03-01,V018,Red Sea,docked,Jeddah Port,Saudi Arabia,open,aluminum,2.5
+2026-03-01,V019,Pacific,in-transit,Shanghai Port,China,open,helium,2.8
+2026-03-01,V020,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,semiconductor,2.0
+2026-03-02,V001,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,aluminum,6.4
+2026-03-02,V002,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,helium,6.9
+2026-03-02,V003,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,helium,6.1
+2026-03-02,V004,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,tungsten,1.3
+2026-03-02,V005,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,aluminum,8.0
+2026-03-02,V006,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,aluminum,7.0
+2026-03-02,V007,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,tungsten,1.6
+2026-03-02,V008,Red Sea,docked,Jeddah Port,Saudi Arabia,open,semiconductor,2.4
+2026-03-02,V009,Atlantic,in-transit,Rotterdam,Netherlands,open,semiconductor,1.4
+2026-03-02,V010,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,none,2.9
+2026-03-02,V011,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,tungsten,0.3
+2026-03-02,V012,Atlantic,docked,Rotterdam,Netherlands,open,helium,1.2
+2026-03-02,V013,Red Sea,docked,Jeddah Port,Saudi Arabia,open,semiconductor,2.1
+2026-03-02,V014,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,tungsten,7.3
+2026-03-02,V015,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,tungsten,2.0
+2026-03-02,V016,Pacific,in-transit,Shanghai Port,China,open,semiconductor,3.9
+2026-03-02,V017,Pacific,in-transit,Shanghai Port,China,open,none,0.5
+2026-03-02,V018,Pacific,in-transit,Shanghai Port,China,open,tungsten,3.7
+2026-03-02,V019,Pacific,in-transit,Shanghai Port,China,open,tungsten,1.7
+2026-03-02,V020,Red Sea,docked,Jeddah Port,Saudi Arabia,open,aluminum,0.5
+2026-03-03,V001,Atlantic,in-transit,Rotterdam,Netherlands,open,tungsten,0.7
+2026-03-03,V002,Pacific,in-transit,Shanghai Port,China,open,helium,1.7
+2026-03-03,V003,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,helium,2.8
+2026-03-03,V004,Atlantic,docked,Rotterdam,Netherlands,open,aluminum,3.8
+2026-03-03,V005,Atlantic,docked,Rotterdam,Netherlands,open,semiconductor,2.1
+2026-03-03,V006,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,tungsten,7.8
+2026-03-03,V007,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,none,2.9
+2026-03-03,V008,Pacific,docked,Shanghai Port,China,open,aluminum,3.8
+2026-03-03,V009,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,aluminum,6.9
+2026-03-03,V010,Atlantic,docked,Rotterdam,Netherlands,open,tungsten,4.0
+2026-03-03,V011,Atlantic,docked,Rotterdam,Netherlands,open,helium,1.5
+2026-03-03,V012,Atlantic,docked,Rotterdam,Netherlands,open,semiconductor,1.4
+2026-03-03,V013,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,tungsten,3.2
+2026-03-03,V014,Pacific,docked,Shanghai Port,China,open,tungsten,3.1
+2026-03-03,V015,Atlantic,docked,Rotterdam,Netherlands,open,tungsten,2.7
+2026-03-03,V016,Red Sea,docked,Jeddah Port,Saudi Arabia,open,semiconductor,3.4
+2026-03-03,V017,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,helium,7.5
+2026-03-03,V018,Red Sea,docked,Jeddah Port,Saudi Arabia,open,tungsten,1.1
+2026-03-03,V019,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,tungsten,7.2
+2026-03-03,V020,Pacific,in-transit,Shanghai Port,China,open,aluminum,1.1
+2026-03-04,V001,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,aluminum,6.7
+2026-03-04,V002,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,aluminum,0.2
+2026-03-04,V003,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,helium,6.8
+2026-03-04,V004,Red Sea,docked,Jeddah Port,Saudi Arabia,open,helium,0.1
+2026-03-04,V005,Atlantic,docked,Rotterdam,Netherlands,open,helium,2.0
+2026-03-04,V006,Pacific,in-transit,Shanghai Port,China,open,aluminum,1.5
+2026-03-04,V007,Pacific,in-transit,Shanghai Port,China,open,none,1.5
+2026-03-04,V008,Pacific,in-transit,Shanghai Port,China,open,helium,2.9
+2026-03-04,V009,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,helium,3.0
+2026-03-04,V010,Pacific,docked,Shanghai Port,China,open,tungsten,3.0
+2026-03-04,V011,Pacific,docked,Shanghai Port,China,open,helium,1.9
+2026-03-04,V012,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,helium,6.7
+2026-03-04,V013,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,helium,7.1
+2026-03-04,V014,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,aluminum,1.6
+2026-03-04,V015,Red Sea,docked,Jeddah Port,Saudi Arabia,open,helium,1.0
+2026-03-04,V016,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,helium,7.8
+2026-03-04,V017,Atlantic,docked,Rotterdam,Netherlands,open,semiconductor,2.6
+2026-03-04,V018,Pacific,in-transit,Shanghai Port,China,open,none,3.3
+2026-03-04,V019,Atlantic,docked,Rotterdam,Netherlands,open,aluminum,2.0
+2026-03-04,V020,Atlantic,docked,Rotterdam,Netherlands,open,aluminum,0.6
+2026-03-05,V001,Atlantic,docked,Rotterdam,Netherlands,open,aluminum,0.9
+2026-03-05,V002,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,helium,7.9
+2026-03-05,V003,Pacific,in-transit,Shanghai Port,China,open,none,3.9
+2026-03-05,V004,Atlantic,in-transit,Rotterdam,Netherlands,open,tungsten,3.7
+2026-03-05,V005,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,helium,0.6
+2026-03-05,V006,Pacific,docked,Shanghai Port,China,open,none,2.6
+2026-03-05,V007,Atlantic,in-transit,Rotterdam,Netherlands,open,semiconductor,2.1
+2026-03-05,V008,Atlantic,in-transit,Rotterdam,Netherlands,open,semiconductor,0.8
+2026-03-05,V009,Atlantic,in-transit,Rotterdam,Netherlands,open,tungsten,1.1
+2026-03-05,V010,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,tungsten,7.4
+2026-03-05,V011,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,tungsten,6.1
+2026-03-05,V012,Atlantic,in-transit,Rotterdam,Netherlands,open,helium,0.3
+2026-03-05,V013,Atlantic,docked,Rotterdam,Netherlands,open,helium,3.0
+2026-03-05,V014,Atlantic,in-transit,Rotterdam,Netherlands,open,aluminum,2.0
+2026-03-05,V015,Atlantic,in-transit,Rotterdam,Netherlands,open,none,1.7
+2026-03-05,V016,Atlantic,docked,Rotterdam,Netherlands,open,semiconductor,3.2
+2026-03-05,V017,Pacific,in-transit,Shanghai Port,China,open,none,1.8
+2026-03-05,V018,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,tungsten,7.5
+2026-03-05,V019,Atlantic,docked,Rotterdam,Netherlands,open,semiconductor,2.2
+2026-03-05,V020,Pacific,docked,Shanghai Port,China,open,tungsten,0.5
+2026-03-06,V001,Atlantic,in-transit,Rotterdam,Netherlands,open,helium,3.0
+2026-03-06,V002,Pacific,in-transit,Shanghai Port,China,open,tungsten,0.6
+2026-03-06,V003,Pacific,docked,Shanghai Port,China,open,helium,3.4
+2026-03-06,V004,Atlantic,docked,Rotterdam,Netherlands,open,aluminum,2.9
+2026-03-06,V005,Pacific,in-transit,Shanghai Port,China,open,semiconductor,1.6
+2026-03-06,V006,Pacific,docked,Shanghai Port,China,open,tungsten,1.7
+2026-03-06,V007,Pacific,docked,Shanghai Port,China,open,helium,3.0
+2026-03-06,V008,Pacific,docked,Shanghai Port,China,open,semiconductor,2.8
+2026-03-06,V009,Atlantic,docked,Rotterdam,Netherlands,open,none,3.9
+2026-03-06,V010,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,tungsten,6.1
+2026-03-06,V011,Pacific,in-transit,Shanghai Port,China,open,aluminum,1.2
+2026-03-06,V012,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,tungsten,7.4
+2026-03-06,V013,Pacific,docked,Shanghai Port,China,open,aluminum,0.3
+2026-03-06,V014,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,aluminum,6.8
+2026-03-06,V015,Atlantic,docked,Rotterdam,Netherlands,open,semiconductor,2.9
+2026-03-06,V016,Pacific,in-transit,Shanghai Port,China,open,none,3.9
+2026-03-06,V017,Red Sea,docked,Jeddah Port,Saudi Arabia,open,aluminum,2.1
+2026-03-06,V018,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,none,0.4
+2026-03-06,V019,Red Sea,docked,Jeddah Port,Saudi Arabia,open,semiconductor,1.7
+2026-03-06,V020,Pacific,in-transit,Shanghai Port,China,open,tungsten,3.3
+2026-03-07,V001,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,helium,0.7
+2026-03-07,V002,Atlantic,in-transit,Rotterdam,Netherlands,open,none,2.9
+2026-03-07,V003,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,helium,6.1
+2026-03-07,V004,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,tungsten,7.7
+2026-03-07,V005,Atlantic,in-transit,Rotterdam,Netherlands,open,semiconductor,1.2
+2026-03-07,V006,Red Sea,docked,Jeddah Port,Saudi Arabia,open,aluminum,0.4
+2026-03-07,V007,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,helium,7.9
+2026-03-07,V008,Atlantic,in-transit,Rotterdam,Netherlands,open,aluminum,1.6
+2026-03-07,V009,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,aluminum,2.6
+2026-03-07,V010,Pacific,in-transit,Shanghai Port,China,open,aluminum,0.6
+2026-03-07,V011,Red Sea,docked,Jeddah Port,Saudi Arabia,open,none,3.5
+2026-03-07,V012,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,semiconductor,2.1
+2026-03-07,V013,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,tungsten,6.3
+2026-03-07,V014,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,aluminum,1.6
+2026-03-07,V015,Pacific,docked,Shanghai Port,China,open,aluminum,1.2
+2026-03-07,V016,Atlantic,docked,Rotterdam,Netherlands,open,aluminum,2.2
+2026-03-07,V017,Red Sea,docked,Jeddah Port,Saudi Arabia,open,helium,3.8
+2026-03-07,V018,Red Sea,docked,Jeddah Port,Saudi Arabia,open,tungsten,2.8
+2026-03-07,V019,Pacific,in-transit,Shanghai Port,China,open,aluminum,1.9
+2026-03-07,V020,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,tungsten,6.4
+2026-03-08,V001,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,aluminum,6.7
+2026-03-08,V002,Atlantic,in-transit,Rotterdam,Netherlands,open,semiconductor,0.5
+2026-03-08,V003,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,aluminum,7.6
+2026-03-08,V004,Pacific,docked,Shanghai Port,China,open,none,2.5
+2026-03-08,V005,Atlantic,in-transit,Rotterdam,Netherlands,open,none,2.6
+2026-03-08,V006,Red Sea,docked,Jeddah Port,Saudi Arabia,open,none,0.2
+2026-03-08,V007,Atlantic,docked,Rotterdam,Netherlands,open,aluminum,2.6
+2026-03-08,V008,Red Sea,docked,Jeddah Port,Saudi Arabia,open,aluminum,1.4
+2026-03-08,V009,Red Sea,docked,Jeddah Port,Saudi Arabia,open,tungsten,1.3
+2026-03-08,V010,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,semiconductor,2.4
+2026-03-08,V011,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,helium,7.2
+2026-03-08,V012,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,tungsten,7.2
+2026-03-08,V013,Red Sea,docked,Jeddah Port,Saudi Arabia,open,semiconductor,3.7
+2026-03-08,V014,Pacific,docked,Shanghai Port,China,open,semiconductor,1.6
+2026-03-08,V015,Pacific,docked,Shanghai Port,China,open,none,3.9
+2026-03-08,V016,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,helium,7.0
+2026-03-08,V017,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,semiconductor,1.4
+2026-03-08,V018,Pacific,in-transit,Shanghai Port,China,open,helium,3.8
+2026-03-08,V019,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,aluminum,6.8
+2026-03-08,V020,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,helium,7.6
+2026-03-09,V001,Atlantic,in-transit,Rotterdam,Netherlands,open,helium,3.0
+2026-03-09,V002,Atlantic,in-transit,Rotterdam,Netherlands,open,semiconductor,3.7
+2026-03-09,V003,Atlantic,docked,Rotterdam,Netherlands,open,semiconductor,1.6
+2026-03-09,V004,Atlantic,in-transit,Rotterdam,Netherlands,open,helium,3.4
+2026-03-09,V005,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,helium,1.6
+2026-03-09,V006,Pacific,docked,Shanghai Port,China,open,tungsten,1.9
+2026-03-09,V007,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,helium,7.7
+2026-03-09,V008,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,aluminum,7.8
+2026-03-09,V009,Pacific,in-transit,Shanghai Port,China,open,aluminum,0.2
+2026-03-09,V010,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,tungsten,6.1
+2026-03-09,V011,Red Sea,docked,Jeddah Port,Saudi Arabia,open,tungsten,3.7
+2026-03-09,V012,Atlantic,in-transit,Rotterdam,Netherlands,open,tungsten,0.4
+2026-03-09,V013,Atlantic,docked,Rotterdam,Netherlands,open,helium,2.9
+2026-03-09,V014,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,tungsten,2.4
+2026-03-09,V015,Pacific,docked,Shanghai Port,China,open,tungsten,1.4
+2026-03-09,V016,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,helium,7.4
+2026-03-09,V017,Atlantic,docked,Rotterdam,Netherlands,open,semiconductor,0.9
+2026-03-09,V018,Atlantic,docked,Rotterdam,Netherlands,open,semiconductor,2.6
+2026-03-09,V019,Atlantic,in-transit,Rotterdam,Netherlands,open,aluminum,0.4
+2026-03-09,V020,Atlantic,docked,Rotterdam,Netherlands,open,tungsten,1.9
+2026-03-10,V001,Pacific,in-transit,Shanghai Port,China,open,tungsten,2.0
+2026-03-10,V002,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,tungsten,6.5
+2026-03-10,V003,Atlantic,docked,Rotterdam,Netherlands,open,tungsten,3.7
+2026-03-10,V004,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,helium,7.7
+2026-03-10,V005,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,helium,6.7
+2026-03-10,V006,Atlantic,docked,Rotterdam,Netherlands,open,semiconductor,2.8
+2026-03-10,V007,Atlantic,in-transit,Rotterdam,Netherlands,open,helium,3.0
+2026-03-10,V008,Atlantic,in-transit,Rotterdam,Netherlands,open,semiconductor,0.1
+2026-03-10,V009,Pacific,in-transit,Shanghai Port,China,open,tungsten,1.3
+2026-03-10,V010,Pacific,in-transit,Shanghai Port,China,open,semiconductor,0.7
+2026-03-10,V011,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,aluminum,1.2
+2026-03-10,V012,Pacific,docked,Shanghai Port,China,open,helium,1.9
+2026-03-10,V013,Pacific,docked,Shanghai Port,China,open,tungsten,3.3
+2026-03-10,V014,Atlantic,in-transit,Rotterdam,Netherlands,open,tungsten,0.3
+2026-03-10,V015,Atlantic,in-transit,Rotterdam,Netherlands,open,semiconductor,1.2
+2026-03-10,V016,Atlantic,docked,Rotterdam,Netherlands,open,semiconductor,2.8
+2026-03-10,V017,Red Sea,docked,Jeddah Port,Saudi Arabia,open,helium,3.3
+2026-03-10,V018,Atlantic,docked,Rotterdam,Netherlands,open,tungsten,1.0
+2026-03-10,V019,Red Sea,docked,Jeddah Port,Saudi Arabia,open,tungsten,1.8
+2026-03-10,V020,Atlantic,docked,Rotterdam,Netherlands,open,none,0.4
+2026-03-11,V001,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,tungsten,7.4
+2026-03-11,V002,Pacific,docked,Shanghai Port,China,open,semiconductor,1.2
+2026-03-11,V003,Atlantic,in-transit,Rotterdam,Netherlands,open,tungsten,1.2
+2026-03-11,V004,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,helium,7.2
+2026-03-11,V005,Atlantic,docked,Rotterdam,Netherlands,open,tungsten,2.3
+2026-03-11,V006,Atlantic,docked,Rotterdam,Netherlands,open,helium,2.5
+2026-03-11,V007,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,aluminum,7.2
+2026-03-11,V008,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,tungsten,1.3
+2026-03-11,V009,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,aluminum,7.3
+2026-03-11,V010,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,helium,2.8
+2026-03-11,V011,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,aluminum,6.1
+2026-03-11,V012,Red Sea,docked,Jeddah Port,Saudi Arabia,open,tungsten,2.4
+2026-03-11,V013,Pacific,in-transit,Shanghai Port,China,open,none,3.4
+2026-03-11,V014,Red Sea,docked,Jeddah Port,Saudi Arabia,open,tungsten,3.7
+2026-03-11,V015,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,aluminum,6.8
+2026-03-11,V016,Red Sea,docked,Jeddah Port,Saudi Arabia,open,tungsten,1.9
+2026-03-11,V017,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,aluminum,1.1
+2026-03-11,V018,Red Sea,docked,Jeddah Port,Saudi Arabia,open,semiconductor,3.2
+2026-03-11,V019,Atlantic,docked,Rotterdam,Netherlands,open,none,2.2
+2026-03-11,V020,Atlantic,in-transit,Rotterdam,Netherlands,open,tungsten,2.0
+2026-03-12,V001,Pacific,docked,Shanghai Port,China,open,aluminum,2.8
+2026-03-12,V002,Atlantic,docked,Rotterdam,Netherlands,open,semiconductor,2.9
+2026-03-12,V003,Atlantic,in-transit,Rotterdam,Netherlands,open,aluminum,4.0
+2026-03-12,V004,Atlantic,in-transit,Rotterdam,Netherlands,open,none,2.3
+2026-03-12,V005,Atlantic,in-transit,Rotterdam,Netherlands,open,none,2.1
+2026-03-12,V006,Atlantic,docked,Rotterdam,Netherlands,open,tungsten,3.0
+2026-03-12,V007,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,aluminum,6.8
+2026-03-12,V008,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,helium,7.0
+2026-03-12,V009,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,aluminum,7.7
+2026-03-12,V010,Atlantic,in-transit,Rotterdam,Netherlands,open,none,2.7
+2026-03-12,V011,Pacific,in-transit,Shanghai Port,China,open,none,0.9
+2026-03-12,V012,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,helium,6.8
+2026-03-12,V013,Pacific,in-transit,Shanghai Port,China,open,aluminum,1.7
+2026-03-12,V014,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,aluminum,6.2
+2026-03-12,V015,Atlantic,docked,Rotterdam,Netherlands,open,helium,3.4
+2026-03-12,V016,Pacific,docked,Shanghai Port,China,open,tungsten,0.6
+2026-03-12,V017,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,helium,1.9
+2026-03-12,V018,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,aluminum,7.9
+2026-03-12,V019,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,helium,6.5
+2026-03-12,V020,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,aluminum,7.7
+2026-03-13,V001,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,helium,1.9
+2026-03-13,V002,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,aluminum,7.3
+2026-03-13,V003,Atlantic,docked,Rotterdam,Netherlands,open,helium,2.6
+2026-03-13,V004,Pacific,docked,Shanghai Port,China,open,tungsten,2.0
+2026-03-13,V005,Pacific,in-transit,Shanghai Port,China,open,semiconductor,1.5
+2026-03-13,V006,Pacific,in-transit,Shanghai Port,China,open,none,2.7
+2026-03-13,V007,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,tungsten,6.1
+2026-03-13,V008,Atlantic,in-transit,Rotterdam,Netherlands,open,aluminum,2.1
+2026-03-13,V009,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,helium,6.8
+2026-03-13,V010,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,aluminum,7.2
+2026-03-13,V011,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,aluminum,6.8
+2026-03-13,V012,Pacific,docked,Shanghai Port,China,open,helium,1.0
+2026-03-13,V013,Pacific,docked,Shanghai Port,China,open,tungsten,2.0
+2026-03-13,V014,Atlantic,in-transit,Rotterdam,Netherlands,open,tungsten,3.0
+2026-03-13,V015,Red Sea,docked,Jeddah Port,Saudi Arabia,open,tungsten,1.9
+2026-03-13,V016,Pacific,in-transit,Shanghai Port,China,open,none,1.3
+2026-03-13,V017,Pacific,in-transit,Shanghai Port,China,open,semiconductor,2.6
+2026-03-13,V018,Atlantic,docked,Rotterdam,Netherlands,open,aluminum,2.2
+2026-03-13,V019,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,tungsten,6.3
+2026-03-13,V020,Atlantic,docked,Rotterdam,Netherlands,open,none,1.1
+2026-03-14,V001,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,tungsten,7.7
+2026-03-14,V002,Red Sea,docked,Jeddah Port,Saudi Arabia,open,aluminum,3.7
+2026-03-14,V003,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,helium,7.7
+2026-03-14,V004,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,semiconductor,3.5
+2026-03-14,V005,Pacific,in-transit,Shanghai Port,China,open,helium,2.4
+2026-03-14,V006,Atlantic,docked,Rotterdam,Netherlands,open,tungsten,1.7
+2026-03-14,V007,Atlantic,docked,Rotterdam,Netherlands,open,semiconductor,1.0
+2026-03-14,V008,Atlantic,in-transit,Rotterdam,Netherlands,open,semiconductor,0.9
+2026-03-14,V009,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,tungsten,6.7
+2026-03-14,V010,Pacific,docked,Shanghai Port,China,open,helium,2.4
+2026-03-14,V011,Red Sea,docked,Jeddah Port,Saudi Arabia,open,aluminum,1.7
+2026-03-14,V012,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,helium,6.8
+2026-03-14,V013,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,tungsten,7.9
+2026-03-14,V014,Atlantic,docked,Rotterdam,Netherlands,open,aluminum,0.5
+2026-03-14,V015,Pacific,in-transit,Shanghai Port,China,open,tungsten,3.6
+2026-03-14,V016,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,helium,6.1
+2026-03-14,V017,Pacific,in-transit,Shanghai Port,China,open,aluminum,2.4
+2026-03-14,V018,Atlantic,in-transit,Rotterdam,Netherlands,open,tungsten,0.8
+2026-03-14,V019,Pacific,docked,Shanghai Port,China,open,tungsten,1.7
+2026-03-14,V020,Atlantic,docked,Rotterdam,Netherlands,open,none,3.0
+2026-03-15,V001,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,aluminum,2.1
+2026-03-15,V002,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,helium,6.3
+2026-03-15,V003,Pacific,in-transit,Shanghai Port,China,open,helium,0.2
+2026-03-15,V004,Atlantic,in-transit,Rotterdam,Netherlands,open,helium,0.7
+2026-03-15,V005,Atlantic,docked,Rotterdam,Netherlands,open,none,2.7
+2026-03-15,V006,Atlantic,in-transit,Rotterdam,Netherlands,open,aluminum,0.8
+2026-03-15,V007,Red Sea,docked,Jeddah Port,Saudi Arabia,open,aluminum,1.6
+2026-03-15,V008,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,tungsten,7.6
+2026-03-15,V009,Atlantic,in-transit,Rotterdam,Netherlands,open,tungsten,2.4
+2026-03-15,V010,Atlantic,docked,Rotterdam,Netherlands,open,helium,2.7
+2026-03-15,V011,Red Sea,docked,Jeddah Port,Saudi Arabia,open,none,3.1
+2026-03-15,V012,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,tungsten,6.2
+2026-03-15,V013,Atlantic,docked,Rotterdam,Netherlands,open,none,1.6
+2026-03-15,V014,Pacific,in-transit,Shanghai Port,China,open,tungsten,0.9
+2026-03-15,V015,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,none,2.4
+2026-03-15,V016,Red Sea,docked,Jeddah Port,Saudi Arabia,open,aluminum,2.5
+2026-03-15,V017,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,tungsten,3.8
+2026-03-15,V018,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,aluminum,3.8
+2026-03-15,V019,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,tungsten,6.3
+2026-03-15,V020,Atlantic,in-transit,Rotterdam,Netherlands,open,helium,4.0
+2026-03-16,V001,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,tungsten,6.5
+2026-03-16,V002,Pacific,docked,Shanghai Port,China,open,helium,2.8
+2026-03-16,V003,Pacific,in-transit,Shanghai Port,China,open,tungsten,0.4
+2026-03-16,V004,Red Sea,docked,Jeddah Port,Saudi Arabia,open,helium,3.1
+2026-03-16,V005,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,tungsten,6.2
+2026-03-16,V006,Pacific,in-transit,Shanghai Port,China,open,helium,3.0
+2026-03-16,V007,Atlantic,docked,Rotterdam,Netherlands,open,none,1.8
+2026-03-16,V008,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,helium,6.3
+2026-03-16,V009,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,tungsten,6.5
+2026-03-16,V010,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,tungsten,8.0
+2026-03-16,V011,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,helium,7.4
+2026-03-16,V012,Pacific,in-transit,Shanghai Port,China,open,none,2.8
+2026-03-16,V013,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,aluminum,7.2
+2026-03-16,V014,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,helium,7.6
+2026-03-16,V015,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,tungsten,7.1
+2026-03-16,V016,Pacific,in-transit,Shanghai Port,China,open,semiconductor,0.2
+2026-03-16,V017,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,aluminum,0.2
+2026-03-16,V018,Pacific,docked,Shanghai Port,China,open,helium,3.8
+2026-03-16,V019,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,tungsten,6.7
+2026-03-16,V020,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,tungsten,7.2
+2026-03-17,V001,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,helium,6.6
+2026-03-17,V002,Pacific,docked,Shanghai Port,China,open,none,4.0
+2026-03-17,V003,Atlantic,docked,Rotterdam,Netherlands,open,tungsten,1.3
+2026-03-17,V004,Atlantic,docked,Rotterdam,Netherlands,open,none,2.5
+2026-03-17,V005,Atlantic,in-transit,Rotterdam,Netherlands,open,tungsten,3.1
+2026-03-17,V006,Pacific,docked,Shanghai Port,China,open,aluminum,2.7
+2026-03-17,V007,Atlantic,docked,Rotterdam,Netherlands,open,none,1.5
+2026-03-17,V008,Atlantic,docked,Rotterdam,Netherlands,open,aluminum,1.6
+2026-03-17,V009,Atlantic,in-transit,Rotterdam,Netherlands,open,none,2.6
+2026-03-17,V010,Pacific,docked,Shanghai Port,China,open,helium,3.2
+2026-03-17,V011,Atlantic,docked,Rotterdam,Netherlands,open,semiconductor,0.5
+2026-03-17,V012,Red Sea,docked,Jeddah Port,Saudi Arabia,open,helium,0.2
+2026-03-17,V013,Atlantic,docked,Rotterdam,Netherlands,open,aluminum,0.7
+2026-03-17,V014,Red Sea,docked,Jeddah Port,Saudi Arabia,open,tungsten,3.2
+2026-03-17,V015,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,aluminum,0.2
+2026-03-17,V016,Pacific,docked,Shanghai Port,China,open,aluminum,2.3
+2026-03-17,V017,Atlantic,docked,Rotterdam,Netherlands,open,tungsten,0.1
+2026-03-17,V018,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,helium,7.1
+2026-03-17,V019,Pacific,docked,Shanghai Port,China,open,helium,0.8
+2026-03-17,V020,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,helium,3.0
+2026-03-18,V001,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,tungsten,6.6
+2026-03-18,V002,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,aluminum,3.8
+2026-03-18,V003,Red Sea,docked,Jeddah Port,Saudi Arabia,open,aluminum,0.0
+2026-03-18,V004,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,tungsten,8.0
+2026-03-18,V005,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,aluminum,7.9
+2026-03-18,V006,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,aluminum,6.1
+2026-03-18,V007,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,aluminum,6.6
+2026-03-18,V008,Red Sea,docked,Jeddah Port,Saudi Arabia,open,aluminum,2.3
+2026-03-18,V009,Atlantic,docked,Rotterdam,Netherlands,open,semiconductor,0.3
+2026-03-18,V010,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,helium,7.2
+2026-03-18,V011,Pacific,in-transit,Shanghai Port,China,open,helium,3.8
+2026-03-18,V012,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,tungsten,6.1
+2026-03-18,V013,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,aluminum,7.2
+2026-03-18,V014,Red Sea,docked,Jeddah Port,Saudi Arabia,open,aluminum,2.4
+2026-03-18,V015,Pacific,in-transit,Shanghai Port,China,open,tungsten,0.1
+2026-03-18,V016,Pacific,in-transit,Shanghai Port,China,open,tungsten,1.1
+2026-03-18,V017,Red Sea,docked,Jeddah Port,Saudi Arabia,open,none,0.2
+2026-03-18,V018,Pacific,docked,Shanghai Port,China,open,tungsten,2.8
+2026-03-18,V019,Red Sea,docked,Jeddah Port,Saudi Arabia,open,aluminum,4.0
+2026-03-18,V020,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,semiconductor,0.1
+2026-03-19,V001,Red Sea,docked,Jeddah Port,Saudi Arabia,open,tungsten,1.3
+2026-03-19,V002,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,tungsten,6.8
+2026-03-19,V003,Pacific,in-transit,Shanghai Port,China,open,tungsten,1.4
+2026-03-19,V004,Atlantic,docked,Rotterdam,Netherlands,open,helium,3.6
+2026-03-19,V005,Atlantic,in-transit,Rotterdam,Netherlands,open,semiconductor,1.5
+2026-03-19,V006,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,tungsten,7.3
+2026-03-19,V007,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,aluminum,1.4
+2026-03-19,V008,Atlantic,in-transit,Rotterdam,Netherlands,open,helium,1.2
+2026-03-19,V009,Atlantic,in-transit,Rotterdam,Netherlands,open,aluminum,3.3
+2026-03-19,V010,Atlantic,in-transit,Rotterdam,Netherlands,open,helium,1.0
+2026-03-19,V011,Atlantic,in-transit,Rotterdam,Netherlands,open,helium,2.7
+2026-03-19,V012,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,helium,6.3
+2026-03-19,V013,Atlantic,in-transit,Rotterdam,Netherlands,open,helium,3.1
+2026-03-19,V014,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,aluminum,7.5
+2026-03-19,V015,Red Sea,docked,Jeddah Port,Saudi Arabia,open,aluminum,2.5
+2026-03-19,V016,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,tungsten,0.3
+2026-03-19,V017,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,semiconductor,1.5
+2026-03-19,V018,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,helium,6.3
+2026-03-19,V019,Atlantic,in-transit,Rotterdam,Netherlands,open,none,3.6
+2026-03-19,V020,Atlantic,in-transit,Rotterdam,Netherlands,open,helium,0.7
+2026-03-20,V001,Pacific,in-transit,Shanghai Port,China,open,none,3.1
+2026-03-20,V002,Pacific,docked,Shanghai Port,China,open,tungsten,2.9
+2026-03-20,V003,Atlantic,in-transit,Rotterdam,Netherlands,open,tungsten,2.6
+2026-03-20,V004,Atlantic,in-transit,Rotterdam,Netherlands,open,semiconductor,3.2
+2026-03-20,V005,Pacific,docked,Shanghai Port,China,open,aluminum,2.5
+2026-03-20,V006,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,aluminum,0.1
+2026-03-20,V007,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,tungsten,1.3
+2026-03-20,V008,Atlantic,docked,Rotterdam,Netherlands,open,tungsten,3.6
+2026-03-20,V009,Red Sea,docked,Jeddah Port,Saudi Arabia,open,helium,2.7
+2026-03-20,V010,Pacific,docked,Shanghai Port,China,open,none,3.9
+2026-03-20,V011,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,aluminum,7.4
+2026-03-20,V012,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,helium,6.7
+2026-03-20,V013,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,helium,6.4
+2026-03-20,V014,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,none,1.2
+2026-03-20,V015,Pacific,in-transit,Shanghai Port,China,open,tungsten,3.0
+2026-03-20,V016,Pacific,docked,Shanghai Port,China,open,tungsten,0.7
+2026-03-20,V017,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,aluminum,6.5
+2026-03-20,V018,Atlantic,in-transit,Rotterdam,Netherlands,open,tungsten,1.9
+2026-03-20,V019,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,semiconductor,0.7
+2026-03-20,V020,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,aluminum,7.7
+2026-03-21,V001,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,helium,6.0
+2026-03-21,V002,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,helium,7.8
+2026-03-21,V003,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,semiconductor,2.8
+2026-03-21,V004,Atlantic,docked,Rotterdam,Netherlands,open,aluminum,3.0
+2026-03-21,V005,Red Sea,docked,Jeddah Port,Saudi Arabia,open,aluminum,3.0
+2026-03-21,V006,Atlantic,docked,Rotterdam,Netherlands,open,semiconductor,3.9
+2026-03-21,V007,Red Sea,docked,Jeddah Port,Saudi Arabia,open,tungsten,0.9
+2026-03-21,V008,Atlantic,in-transit,Rotterdam,Netherlands,open,helium,2.4
+2026-03-21,V009,Atlantic,in-transit,Rotterdam,Netherlands,open,aluminum,1.6
+2026-03-21,V010,Pacific,docked,Shanghai Port,China,open,helium,2.3
+2026-03-21,V011,Red Sea,docked,Jeddah Port,Saudi Arabia,open,none,0.1
+2026-03-21,V012,Atlantic,docked,Rotterdam,Netherlands,open,helium,0.9
+2026-03-21,V013,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,tungsten,7.8
+2026-03-21,V014,Atlantic,docked,Rotterdam,Netherlands,open,aluminum,2.9
+2026-03-21,V015,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,aluminum,6.4
+2026-03-21,V016,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,helium,6.9
+2026-03-21,V017,Pacific,in-transit,Shanghai Port,China,open,helium,3.3
+2026-03-21,V018,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,aluminum,6.2
+2026-03-21,V019,Pacific,in-transit,Shanghai Port,China,open,semiconductor,1.8
+2026-03-21,V020,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,helium,7.7
+2026-03-22,V001,Pacific,in-transit,Shanghai Port,China,open,helium,2.7
+2026-03-22,V002,Atlantic,in-transit,Rotterdam,Netherlands,open,semiconductor,0.6
+2026-03-22,V003,Atlantic,in-transit,Rotterdam,Netherlands,open,none,0.7
+2026-03-22,V004,Atlantic,in-transit,Rotterdam,Netherlands,open,semiconductor,2.3
+2026-03-22,V005,Pacific,in-transit,Shanghai Port,China,open,tungsten,2.4
+2026-03-22,V006,Pacific,docked,Shanghai Port,China,open,aluminum,2.1
+2026-03-22,V007,Red Sea,docked,Jeddah Port,Saudi Arabia,open,tungsten,3.7
+2026-03-22,V008,Red Sea,docked,Jeddah Port,Saudi Arabia,open,semiconductor,3.0
+2026-03-22,V009,Red Sea,docked,Jeddah Port,Saudi Arabia,open,none,2.0
+2026-03-22,V010,Atlantic,docked,Rotterdam,Netherlands,open,aluminum,1.2
+2026-03-22,V011,Pacific,docked,Shanghai Port,China,open,none,2.7
+2026-03-22,V012,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,helium,7.7
+2026-03-22,V013,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,semiconductor,0.4
+2026-03-22,V014,Atlantic,docked,Rotterdam,Netherlands,open,tungsten,0.3
+2026-03-22,V015,Atlantic,in-transit,Rotterdam,Netherlands,open,tungsten,0.1
+2026-03-22,V016,Pacific,in-transit,Shanghai Port,China,open,none,2.4
+2026-03-22,V017,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,aluminum,6.3
+2026-03-22,V018,Pacific,docked,Shanghai Port,China,open,aluminum,3.2
+2026-03-22,V019,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,helium,6.9
+2026-03-22,V020,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,aluminum,1.8
+2026-03-23,V001,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,aluminum,7.8
+2026-03-23,V002,Pacific,in-transit,Shanghai Port,China,open,helium,0.1
+2026-03-23,V003,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,aluminum,6.6
+2026-03-23,V004,Atlantic,docked,Rotterdam,Netherlands,open,none,1.0
+2026-03-23,V005,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,tungsten,7.1
+2026-03-23,V006,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,helium,0.6
+2026-03-23,V007,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,aluminum,6.2
+2026-03-23,V008,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,tungsten,3.4
+2026-03-23,V009,Atlantic,docked,Rotterdam,Netherlands,open,helium,0.3
+2026-03-23,V010,Pacific,in-transit,Shanghai Port,China,open,tungsten,3.0
+2026-03-23,V011,Atlantic,in-transit,Rotterdam,Netherlands,open,semiconductor,2.1
+2026-03-23,V012,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,none,1.8
+2026-03-23,V013,Pacific,in-transit,Shanghai Port,China,open,aluminum,1.3
+2026-03-23,V014,Pacific,docked,Shanghai Port,China,open,none,0.6
+2026-03-23,V015,Pacific,docked,Shanghai Port,China,open,semiconductor,1.1
+2026-03-23,V016,Atlantic,in-transit,Rotterdam,Netherlands,open,semiconductor,1.5
+2026-03-23,V017,Atlantic,in-transit,Rotterdam,Netherlands,open,helium,0.7
+2026-03-23,V018,Pacific,docked,Shanghai Port,China,open,helium,3.5
+2026-03-23,V019,Atlantic,in-transit,Rotterdam,Netherlands,open,semiconductor,2.3
+2026-03-23,V020,Pacific,docked,Shanghai Port,China,open,aluminum,3.0
+2026-03-24,V001,Pacific,in-transit,Shanghai Port,China,open,helium,0.5
+2026-03-24,V002,Pacific,in-transit,Shanghai Port,China,open,aluminum,2.4
+2026-03-24,V003,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,tungsten,6.3
+2026-03-24,V004,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,none,1.8
+2026-03-24,V005,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,tungsten,6.6
+2026-03-24,V006,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,tungsten,6.4
+2026-03-24,V007,Red Sea,docked,Jeddah Port,Saudi Arabia,open,tungsten,0.7
+2026-03-24,V008,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,none,0.8
+2026-03-24,V009,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,aluminum,7.1
+2026-03-24,V010,Red Sea,docked,Jeddah Port,Saudi Arabia,open,none,2.9
+2026-03-24,V011,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,aluminum,1.0
+2026-03-24,V012,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,none,0.2
+2026-03-24,V013,Pacific,in-transit,Shanghai Port,China,open,helium,0.2
+2026-03-24,V014,Atlantic,in-transit,Rotterdam,Netherlands,open,semiconductor,2.1
+2026-03-24,V015,Atlantic,docked,Rotterdam,Netherlands,open,helium,1.1
+2026-03-24,V016,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,helium,6.3
+2026-03-24,V017,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,aluminum,6.3
+2026-03-24,V018,Pacific,in-transit,Shanghai Port,China,open,semiconductor,2.2
+2026-03-24,V019,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,semiconductor,2.9
+2026-03-24,V020,Atlantic,in-transit,Rotterdam,Netherlands,open,tungsten,0.4
+2026-03-25,V001,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,helium,1.1
+2026-03-25,V002,Atlantic,docked,Rotterdam,Netherlands,open,none,1.9
+2026-03-25,V003,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,semiconductor,0.8
+2026-03-25,V004,Red Sea,docked,Jeddah Port,Saudi Arabia,open,aluminum,0.7
+2026-03-25,V005,Pacific,docked,Shanghai Port,China,open,helium,3.4
+2026-03-25,V006,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,helium,6.2
+2026-03-25,V007,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,helium,6.7
+2026-03-25,V008,Atlantic,docked,Rotterdam,Netherlands,open,semiconductor,2.5
+2026-03-25,V009,Red Sea,docked,Jeddah Port,Saudi Arabia,open,aluminum,0.0
+2026-03-25,V010,Red Sea,docked,Jeddah Port,Saudi Arabia,open,semiconductor,2.2
+2026-03-25,V011,Atlantic,docked,Rotterdam,Netherlands,open,aluminum,3.8
+2026-03-25,V012,Red Sea,docked,Jeddah Port,Saudi Arabia,open,tungsten,1.2
+2026-03-25,V013,Atlantic,docked,Rotterdam,Netherlands,open,tungsten,2.6
+2026-03-25,V014,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,aluminum,7.6
+2026-03-25,V015,Red Sea,docked,Jeddah Port,Saudi Arabia,open,helium,1.7
+2026-03-25,V016,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,none,0.1
+2026-03-25,V017,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,helium,7.5
+2026-03-25,V018,Red Sea,docked,Jeddah Port,Saudi Arabia,open,helium,3.8
+2026-03-25,V019,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,aluminum,6.4
+2026-03-25,V020,Atlantic,docked,Rotterdam,Netherlands,open,aluminum,0.5
+2026-03-26,V001,Pacific,docked,Shanghai Port,China,open,helium,1.7
+2026-03-26,V002,Red Sea,docked,Jeddah Port,Saudi Arabia,open,tungsten,2.1
+2026-03-26,V003,Atlantic,in-transit,Rotterdam,Netherlands,open,none,3.5
+2026-03-26,V004,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,semiconductor,1.0
+2026-03-26,V005,Pacific,in-transit,Shanghai Port,China,open,helium,0.7
+2026-03-26,V006,Atlantic,docked,Rotterdam,Netherlands,open,tungsten,3.9
+2026-03-26,V007,Atlantic,docked,Rotterdam,Netherlands,open,tungsten,2.0
+2026-03-26,V008,Pacific,in-transit,Shanghai Port,China,open,aluminum,3.8
+2026-03-26,V009,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,none,2.7
+2026-03-26,V010,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,tungsten,7.0
+2026-03-26,V011,Pacific,in-transit,Shanghai Port,China,open,helium,1.6
+2026-03-26,V012,Pacific,in-transit,Shanghai Port,China,open,tungsten,0.4
+2026-03-26,V013,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,aluminum,3.5
+2026-03-26,V014,Red Sea,docked,Jeddah Port,Saudi Arabia,open,none,3.4
+2026-03-26,V015,Pacific,in-transit,Shanghai Port,China,open,tungsten,1.1
+2026-03-26,V016,Pacific,in-transit,Shanghai Port,China,open,helium,3.3
+2026-03-26,V017,Pacific,docked,Shanghai Port,China,open,tungsten,1.9
+2026-03-26,V018,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,helium,7.2
+2026-03-26,V019,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,tungsten,6.5
+2026-03-26,V020,Atlantic,docked,Rotterdam,Netherlands,open,aluminum,2.3
+2026-03-27,V001,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,semiconductor,0.5
+2026-03-27,V002,Atlantic,docked,Rotterdam,Netherlands,open,semiconductor,0.5
+2026-03-27,V003,Pacific,in-transit,Shanghai Port,China,open,none,3.3
+2026-03-27,V004,Pacific,in-transit,Shanghai Port,China,open,semiconductor,1.4
+2026-03-27,V005,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,tungsten,1.5
+2026-03-27,V006,Pacific,in-transit,Shanghai Port,China,open,tungsten,2.9
+2026-03-27,V007,Pacific,in-transit,Shanghai Port,China,open,semiconductor,2.8
+2026-03-27,V008,Atlantic,docked,Rotterdam,Netherlands,open,tungsten,2.5
+2026-03-27,V009,Atlantic,docked,Rotterdam,Netherlands,open,helium,3.9
+2026-03-27,V010,Atlantic,docked,Rotterdam,Netherlands,open,tungsten,0.6
+2026-03-27,V011,Pacific,in-transit,Shanghai Port,China,open,aluminum,3.1
+2026-03-27,V012,Atlantic,in-transit,Rotterdam,Netherlands,open,aluminum,0.8
+2026-03-27,V013,Atlantic,docked,Rotterdam,Netherlands,open,helium,2.5
+2026-03-27,V014,Pacific,in-transit,Shanghai Port,China,open,helium,0.3
+2026-03-27,V015,Red Sea,docked,Jeddah Port,Saudi Arabia,open,helium,0.1
+2026-03-27,V016,Atlantic,docked,Rotterdam,Netherlands,open,aluminum,0.9
+2026-03-27,V017,Atlantic,docked,Rotterdam,Netherlands,open,none,0.7
+2026-03-27,V018,Atlantic,in-transit,Rotterdam,Netherlands,open,tungsten,3.2
+2026-03-27,V019,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,semiconductor,0.4
+2026-03-27,V020,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,tungsten,7.9
+2026-03-28,V001,Atlantic,docked,Rotterdam,Netherlands,open,none,1.9
+2026-03-28,V002,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,tungsten,7.0
+2026-03-28,V003,Red Sea,docked,Jeddah Port,Saudi Arabia,open,none,1.2
+2026-03-28,V004,Pacific,in-transit,Shanghai Port,China,open,semiconductor,0.0
+2026-03-28,V005,Pacific,docked,Shanghai Port,China,open,none,1.8
+2026-03-28,V006,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,helium,6.9
+2026-03-28,V007,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,helium,7.9
+2026-03-28,V008,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,none,3.8
+2026-03-28,V009,Pacific,docked,Shanghai Port,China,open,helium,1.9
+2026-03-28,V010,Atlantic,docked,Rotterdam,Netherlands,open,semiconductor,2.2
+2026-03-28,V011,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,tungsten,7.4
+2026-03-28,V012,Red Sea,docked,Jeddah Port,Saudi Arabia,open,none,3.1
+2026-03-28,V013,Pacific,docked,Shanghai Port,China,open,aluminum,2.9
+2026-03-28,V014,Pacific,in-transit,Shanghai Port,China,open,semiconductor,3.1
+2026-03-28,V015,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,helium,6.4
+2026-03-28,V016,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,aluminum,7.2
+2026-03-28,V017,Atlantic,in-transit,Rotterdam,Netherlands,open,helium,3.8
+2026-03-28,V018,Red Sea,docked,Jeddah Port,Saudi Arabia,open,semiconductor,0.1
+2026-03-28,V019,Pacific,docked,Shanghai Port,China,open,semiconductor,3.0
+2026-03-28,V020,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,tungsten,6.6
+2026-03-29,V001,Pacific,docked,Shanghai Port,China,open,tungsten,2.9
+2026-03-29,V002,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,tungsten,6.8
+2026-03-29,V003,Pacific,in-transit,Shanghai Port,China,open,tungsten,0.5
+2026-03-29,V004,Red Sea,docked,Jeddah Port,Saudi Arabia,open,aluminum,1.6
+2026-03-29,V005,Red Sea,docked,Jeddah Port,Saudi Arabia,open,semiconductor,0.2
+2026-03-29,V006,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,helium,2.9
+2026-03-29,V007,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,helium,6.7
+2026-03-29,V008,Red Sea,docked,Jeddah Port,Saudi Arabia,open,none,0.0
+2026-03-29,V009,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,tungsten,6.6
+2026-03-29,V010,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,aluminum,6.6
+2026-03-29,V011,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,helium,7.4
+2026-03-29,V012,Red Sea,docked,Jeddah Port,Saudi Arabia,open,aluminum,3.5
+2026-03-29,V013,Atlantic,in-transit,Rotterdam,Netherlands,open,tungsten,3.6
+2026-03-29,V014,Atlantic,docked,Rotterdam,Netherlands,open,none,4.0
+2026-03-29,V015,Pacific,in-transit,Shanghai Port,China,open,aluminum,1.2
+2026-03-29,V016,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,tungsten,7.6
+2026-03-29,V017,Pacific,docked,Shanghai Port,China,open,semiconductor,0.9
+2026-03-29,V018,Atlantic,docked,Rotterdam,Netherlands,open,none,0.7
+2026-03-29,V019,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,aluminum,7.9
+2026-03-29,V020,Atlantic,in-transit,Rotterdam,Netherlands,open,aluminum,1.8
+2026-03-30,V001,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,tungsten,6.1
+2026-03-30,V002,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,aluminum,1.9
+2026-03-30,V003,Atlantic,in-transit,Rotterdam,Netherlands,open,tungsten,2.6
+2026-03-30,V004,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,semiconductor,2.2
+2026-03-30,V005,Red Sea,docked,Jeddah Port,Saudi Arabia,open,semiconductor,3.6
+2026-03-30,V006,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,helium,1.5
+2026-03-30,V007,Pacific,docked,Shanghai Port,China,open,semiconductor,2.0
+2026-03-30,V008,Pacific,in-transit,Shanghai Port,China,open,tungsten,1.7
+2026-03-30,V009,Atlantic,in-transit,Rotterdam,Netherlands,open,tungsten,1.7
+2026-03-30,V010,Red Sea,docked,Jeddah Port,Saudi Arabia,open,aluminum,3.2
+2026-03-30,V011,Atlantic,in-transit,Rotterdam,Netherlands,open,helium,0.6
+2026-03-30,V012,Gulf,in-transit,Hormuz Terminal,UAE,partially-closed,tungsten,6.6
+2026-03-30,V013,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,tungsten,6.8
+2026-03-30,V014,Red Sea,docked,Jeddah Port,Saudi Arabia,open,none,0.3
+2026-03-30,V015,Atlantic,docked,Rotterdam,Netherlands,open,tungsten,1.9
+2026-03-30,V016,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,helium,6.0
+2026-03-30,V017,Pacific,docked,Shanghai Port,China,open,semiconductor,3.1
+2026-03-30,V018,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,aluminum,8.0
+2026-03-30,V019,Pacific,in-transit,Shanghai Port,China,open,none,0.9
+2026-03-30,V020,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,aluminum,1.7
+2026-03-31,V001,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,helium,7.5
+2026-03-31,V002,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,helium,6.4
+2026-03-31,V003,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,helium,6.2
+2026-03-31,V004,Red Sea,docked,Jeddah Port,Saudi Arabia,open,aluminum,0.6
+2026-03-31,V005,Red Sea,docked,Jeddah Port,Saudi Arabia,open,helium,1.6
+2026-03-31,V006,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,tungsten,3.6
+2026-03-31,V007,Pacific,in-transit,Shanghai Port,China,open,aluminum,0.4
+2026-03-31,V008,Gulf,diverted,Hormuz Terminal,UAE,partially-closed,tungsten,6.1
+2026-03-31,V009,Pacific,in-transit,Shanghai Port,China,open,tungsten,0.4
+2026-03-31,V010,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,helium,6.5
+2026-03-31,V011,Red Sea,docked,Jeddah Port,Saudi Arabia,open,none,3.0
+2026-03-31,V012,Atlantic,docked,Rotterdam,Netherlands,open,tungsten,3.7
+2026-03-31,V013,Atlantic,docked,Rotterdam,Netherlands,open,aluminum,1.7
+2026-03-31,V014,Red Sea,in-transit,Jeddah Port,Saudi Arabia,open,tungsten,1.1
+2026-03-31,V015,Red Sea,docked,Jeddah Port,Saudi Arabia,open,tungsten,3.6
+2026-03-31,V016,Red Sea,docked,Jeddah Port,Saudi Arabia,open,aluminum,1.7
+2026-03-31,V017,Atlantic,in-transit,Rotterdam,Netherlands,open,none,3.0
+2026-03-31,V018,Pacific,docked,Shanghai Port,China,open,tungsten,1.0
+2026-03-31,V019,Red Sea,docked,Jeddah Port,Saudi Arabia,open,tungsten,0.1
+2026-03-31,V020,Gulf,stranded,Hormuz Terminal,UAE,partially-closed,tungsten,6.9

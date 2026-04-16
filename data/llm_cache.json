@@ -1,0 +1,21 @@
+{
+  "materials": {
+    "helium": {
+      "rationale": "Helium is now trading sharply higher, and Mexico plus India offer the fastest, lowest-risk alternative sourcing paths while still keeping route exposure under control.",
+      "executive": "Helium exposure is the most urgent supply risk: the Gulf route shock has driven a severe disruption and the best mitigation is to shift orders to nearshore and friend-shore providers before inventory erosion creates a production gap."
+    },
+    "tungsten": {
+      "rationale": "The best nearshore and friend-shore suppliers balance reliability and a moderate cost premium, giving Dell coverage without relying on China or the Gulf route.",
+      "executive": "Tungsten is the second urgent material risk. Supply disruptions and tariffs mean the top recommendation is a mixed sourcing strategy using Mexico and South Korea to protect production while avoiding high-China exposure."
+    },
+    "aluminum": {
+      "rationale": "Aluminum can be sourced from Japan or Mexico with only a modest premium, preserving chassis production while the Gulf logistics disruption persists.",
+      "executive": "Aluminum risk is elevated but manageable through friend-shore and nearshore suppliers, keeping the cost increase contained and lead times short."
+    },
+    "semiconductor": {
+      "rationale": "Nearshore and friend-shore semiconductor suppliers offer the best mix of reliability and lead time, reducing the need to depend on exposed China or Gulf-based capacity.",
+      "executive": "Semiconductor risk is elevated due to the wider supply shock, and the top strategy is to lock in India or South Korea alternatives before demand outpaces the constrained production pipeline."
+    }
+  },
+  "briefing": "A sudden 2026 Gulf route shock is now pushing multiple materials into red. Helium and tungsten are the most urgent risks, and the top nearshore/friend-shore moves are already identified to keep the production window open while limiting tariff and freight drag."
+}

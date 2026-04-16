@@ -1,0 +1,6 @@
+sku,supplier,supplier_country,starting_inventory,daily_burn_rate,reorder_lead_time,safety_stock_threshold,tariff_rate_percent,pre_shock_unit_cost,post_shock_unit_cost
+PowerEdge Server CPU,Taiwan Semiconductor,Taiwan,420,6,28,120,25,215.0,275.0
+GPU Module,Korea Graphics,South Korea,330,7,26,110,25,320.0,405.0
+Helium-Dependent Memory Chip,Gulf Fab Co.,UAE,360,4,22,90,25,180.0,260.0
+Aluminum Chassis Component,Emirates Metals,UAE,380,8,24,130,25,45.0,62.0
+Tungsten Precision Component,China Precision,China,430,5,30,95,145,88.0,220.0

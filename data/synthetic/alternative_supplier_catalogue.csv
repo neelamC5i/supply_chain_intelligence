@@ -1,0 +1,25 @@
+supplier_id,material,supplier_name,country,region,capacity_units_per_month,cost_premium_percent_over_baseline,lead_time_days,reliability_score,geopolitical_risk_score,tariff_rate_percent,currently_active
+ALT-HE-01,helium,Mexican Gasworks,Mexico,nearshore,1200,20,14,78,22,25,True
+ALT-HE-02,helium,India Cryogenics,India,friend-shore,800,12,18,85,36,25,True
+ALT-HE-03,helium,US Helium Works,USA,domestic,500,45,10,92,18,0,True
+ALT-TU-01,tungsten,Mexico Heavy Metals,Mexico,nearshore,700,18,16,72,28,25,True
+ALT-TU-02,tungsten,Korea Rare Metals,South Korea,friend-shore,900,14,20,80,32,25,True
+ALT-TU-03,tungsten,Eastern Europe Tungsten,Poland,nearshore,600,22,22,68,34,25,True
+ALT-AL-01,aluminum,Mexico Aluminum Works,Mexico,nearshore,4200,16,15,82,24,25,True
+ALT-AL-02,aluminum,Japan Light Metals,Japan,friend-shore,3400,11,18,88,16,25,True
+ALT-AL-03,aluminum,US Aluminum Forge,USA,domestic,1500,40,12,90,10,0,True
+ALT-SE-01,semiconductor,India Silicon Foundry,India,friend-shore,2200,13,21,76,30,25,True
+ALT-SE-02,semiconductor,Korea Fab Alliance,South Korea,friend-shore,2800,10,19,84,28,25,True
+ALT-SE-03,semiconductor,US Silicon Works,USA,domestic,1300,48,14,94,12,0,True
+ALT-HE-04,helium,Eastern Europe Gases,Poland,nearshore,700,22,19,70,40,25,True
+ALT-TU-04,tungsten,China Strategic Metals,China,friend-shore,1100,9,25,82,72,145,False
+ALT-HE-05,helium,Gulf Helium Resupply,UAE,foreign,900,14,20,61,66,25,False
+ALT-AL-04,aluminum,China Aluminum Group,China,friend-shore,3200,10,23,74,78,145,False
+ALT-SE-04,semiconductor,Mexico Silicon Cluster,Mexico,nearshore,1900,17,22,70,27,25,True
+ALT-AL-05,aluminum,US MetalWorks,USA,domestic,1800,52,13,88,14,0,True
+ALT-TU-05,tungsten,India Tungsten Partners,India,friend-shore,800,16,21,74,38,25,True
+ALT-HE-06,helium,Japan Noble Gases,Japan,friend-shore,850,15,17,86,20,25,True
+ALT-SE-05,semiconductor,Japan MicroFab,Japan,friend-shore,2600,11,18,88,22,25,True
+ALT-TU-06,tungsten,Domestic Metalworks,USA,domestic,450,55,12,92,12,0,True
+ALT-AL-06,aluminum,India Aluminum Group,India,friend-shore,2700,18,20,78,34,25,True
+ALT-SE-06,semiconductor,Eastern Europe Fab,Poland,nearshore,1700,19,23,68,39,25,True

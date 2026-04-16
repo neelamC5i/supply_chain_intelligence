@@ -1,0 +1,22 @@
+[
+  {
+    "sku": "PowerEdge Server CPU",
+    "path": "poweredge_server_cpu.json"
+  },
+  {
+    "sku": "GPU Module",
+    "path": "gpu_module.json"
+  },
+  {
+    "sku": "Helium-Dependent Memory Chip",
+    "path": "helium-dependent_memory_chip.json"
+  },
+  {
+    "sku": "Aluminum Chassis Component",
+    "path": "aluminum_chassis_component.json"
+  },
+  {
+    "sku": "Tungsten Precision Component",
+    "path": "tungsten_precision_component.json"
+  }
+]

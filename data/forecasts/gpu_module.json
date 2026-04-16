@@ -1,0 +1,729 @@
+{
+  "sku": "GPU Module",
+  "baseline": [
+    {
+      "day": 1,
+      "inventory": 330
+    },
+    {
+      "day": 2,
+      "inventory": 323
+    },
+    {
+      "day": 3,
+      "inventory": 316
+    },
+    {
+      "day": 4,
+      "inventory": 309
+    },
+    {
+      "day": 5,
+      "inventory": 302
+    },
+    {
+      "day": 6,
+      "inventory": 295
+    },
+    {
+      "day": 7,
+      "inventory": 288
+    },
+    {
+      "day": 8,
+      "inventory": 281
+    },
+    {
+      "day": 9,
+      "inventory": 274
+    },
+    {
+      "day": 10,
+      "inventory": 267
+    },
+    {
+      "day": 11,
+      "inventory": 260
+    },
+    {
+      "day": 12,
+      "inventory": 253
+    },
+    {
+      "day": 13,
+      "inventory": 246
+    },
+    {
+      "day": 14,
+      "inventory": 239
+    },
+    {
+      "day": 15,
+      "inventory": 232
+    },
+    {
+      "day": 16,
+      "inventory": 225
+    },
+    {
+      "day": 17,
+      "inventory": 218
+    },
+    {
+      "day": 18,
+      "inventory": 211
+    },
+    {
+      "day": 19,
+      "inventory": 204
+    },
+    {
+      "day": 20,
+      "inventory": 197
+    },
+    {
+      "day": 21,
+      "inventory": 190
+    },
+    {
+      "day": 22,
+      "inventory": 183
+    },
+    {
+      "day": 23,
+      "inventory": 176
+    },
+    {
+      "day": 24,
+      "inventory": 169
+    },
+    {
+      "day": 25,
+      "inventory": 162
+    },
+    {
+      "day": 26,
+      "inventory": 155
+    },
+    {
+      "day": 27,
+      "inventory": 148
+    },
+    {
+      "day": 28,
+      "inventory": 141
+    },
+    {
+      "day": 29,
+      "inventory": 134
+    },
+    {
+      "day": 30,
+      "inventory": 127
+    },
+    {
+      "day": 31,
+      "inventory": 120
+    },
+    {
+      "day": 32,
+      "inventory": 113
+    },
+    {
+      "day": 33,
+      "inventory": 106
+    },
+    {
+      "day": 34,
+      "inventory": 99
+    },
+    {
+      "day": 35,
+      "inventory": 92
+    },
+    {
+      "day": 36,
+      "inventory": 85
+    },
+    {
+      "day": 37,
+      "inventory": 78
+    },
+    {
+      "day": 38,
+      "inventory": 71
+    },
+    {
+      "day": 39,
+      "inventory": 64
+    },
+    {
+      "day": 40,
+      "inventory": 57
+    },
+    {
+      "day": 41,
+      "inventory": 50
+    },
+    {
+      "day": 42,
+      "inventory": 43
+    },
+    {
+      "day": 43,
+      "inventory": 36
+    },
+    {
+      "day": 44,
+      "inventory": 29
+    },
+    {
+      "day": 45,
+      "inventory": 22
+    },
+    {
+      "day": 46,
+      "inventory": 15
+    },
+    {
+      "day": 47,
+      "inventory": 8
+    },
+    {
+      "day": 48,
+      "inventory": 1
+    },
+    {
+      "day": 49,
+      "inventory": 0
+    },
+    {
+      "day": 50,
+      "inventory": 0
+    },
+    {
+      "day": 51,
+      "inventory": 0
+    },
+    {
+      "day": 52,
+      "inventory": 0
+    },
+    {
+      "day": 53,
+      "inventory": 0
+    },
+    {
+      "day": 54,
+      "inventory": 0
+    },
+    {
+      "day": 55,
+      "inventory": 0
+    },
+    {
+      "day": 56,
+      "inventory": 0
+    },
+    {
+      "day": 57,
+      "inventory": 0
+    },
+    {
+      "day": 58,
+      "inventory": 0
+    },
+    {
+      "day": 59,
+      "inventory": 0
+    },
+    {
+      "day": 60,
+      "inventory": 0
+    },
+    {
+      "day": 61,
+      "inventory": 0
+    },
+    {
+      "day": 62,
+      "inventory": 0
+    },
+    {
+      "day": 63,
+      "inventory": 0
+    },
+    {
+      "day": 64,
+      "inventory": 0
+    },
+    {
+      "day": 65,
+      "inventory": 0
+    },
+    {
+      "day": 66,
+      "inventory": 0
+    },
+    {
+      "day": 67,
+      "inventory": 0
+    },
+    {
+      "day": 68,
+      "inventory": 0
+    },
+    {
+      "day": 69,
+      "inventory": 0
+    },
+    {
+      "day": 70,
+      "inventory": 0
+    },
+    {
+      "day": 71,
+      "inventory": 0
+    },
+    {
+      "day": 72,
+      "inventory": 0
+    },
+    {
+      "day": 73,
+      "inventory": 0
+    },
+    {
+      "day": 74,
+      "inventory": 0
+    },
+    {
+      "day": 75,
+      "inventory": 0
+    },
+    {
+      "day": 76,
+      "inventory": 0
+    },
+    {
+      "day": 77,
+      "inventory": 0
+    },
+    {
+      "day": 78,
+      "inventory": 0
+    },
+    {
+      "day": 79,
+      "inventory": 0
+    },
+    {
+      "day": 80,
+      "inventory": 0
+    },
+    {
+      "day": 81,
+      "inventory": 0
+    },
+    {
+      "day": 82,
+      "inventory": 0
+    },
+    {
+      "day": 83,
+      "inventory": 0
+    },
+    {
+      "day": 84,
+      "inventory": 0
+    },
+    {
+      "day": 85,
+      "inventory": 0
+    },
+    {
+      "day": 86,
+      "inventory": 0
+    },
+    {
+      "day": 87,
+      "inventory": 0
+    },
+    {
+      "day": 88,
+      "inventory": 0
+    },
+    {
+      "day": 89,
+      "inventory": 0
+    },
+    {
+      "day": 90,
+      "inventory": 0
+    }
+  ],
+  "disruption": [
+    {
+      "day": 1,
+      "inventory": 330
+    },
+    {
+      "day": 2,
+      "inventory": 323
+    },
+    {
+      "day": 3,
+      "inventory": 316
+    },
+    {
+      "day": 4,
+      "inventory": 309
+    },
+    {
+      "day": 5,
+      "inventory": 302
+    },
+    {
+      "day": 6,
+      "inventory": 295
+    },
+    {
+      "day": 7,
+      "inventory": 288
+    },
+    {
+      "day": 8,
+      "inventory": 281
+    },
+    {
+      "day": 9,
+      "inventory": 274
+    },
+    {
+      "day": 10,
+      "inventory": 267
+    },
+    {
+      "day": 11,
+      "inventory": 260
+    },
+    {
+      "day": 12,
+      "inventory": 253
+    },
+    {
+      "day": 13,
+      "inventory": 246
+    },
+    {
+      "day": 14,
+      "inventory": 239
+    },
+    {
+      "day": 15,
+      "inventory": 232
+    },
+    {
+      "day": 16,
+      "inventory": 225
+    },
+    {
+      "day": 17,
+      "inventory": 218
+    },
+    {
+      "day": 18,
+      "inventory": 211
+    },
+    {
+      "day": 19,
+      "inventory": 204
+    },
+    {
+      "day": 20,
+      "inventory": 197
+    },
+    {
+      "day": 21,
+      "inventory": 190
+    },
+    {
+      "day": 22,
+      "inventory": 183
+    },
+    {
+      "day": 23,
+      "inventory": 176
+    },
+    {
+      "day": 24,
+      "inventory": 169
+    },
+    {
+      "day": 25,
+      "inventory": 162
+    },
+    {
+      "day": 26,
+      "inventory": 155
+    },
+    {
+      "day": 27,
+      "inventory": 148
+    },
+    {
+      "day": 28,
+      "inventory": 141
+    },
+    {
+      "day": 29,
+      "inventory": 134
+    },
+    {
+      "day": 30,
+      "inventory": 127
+    },
+    {
+      "day": 31,
+      "inventory": 120
+    },
+    {
+      "day": 32,
+      "inventory": 113
+    },
+    {
+      "day": 33,
+      "inventory": 106
+    },
+    {
+      "day": 34,
+      "inventory": 99
+    },
+    {
+      "day": 35,
+      "inventory": 92
+    },
+    {
+      "day": 36,
+      "inventory": 85
+    },
+    {
+      "day": 37,
+      "inventory": 78
+    },
+    {
+      "day": 38,
+      "inventory": 71
+    },
+    {
+      "day": 39,
+      "inventory": 64
+    },
+    {
+      "day": 40,
+      "inventory": 57
+    },
+    {
+      "day": 41,
+      "inventory": 50
+    },
+    {
+      "day": 42,
+      "inventory": 43
+    },
+    {
+      "day": 43,
+      "inventory": 36
+    },
+    {
+      "day": 44,
+      "inventory": 29
+    },
+    {
+      "day": 45,
+      "inventory": 22
+    },
+    {
+      "day": 46,
+      "inventory": 12.2
+    },
+    {
+      "day": 47,
+      "inventory": 2.4
+    },
+    {
+      "day": 48,
+      "inventory": 0
+    },
+    {
+      "day": 49,
+      "inventory": 0
+    },
+    {
+      "day": 50,
+      "inventory": 0
+    },
+    {
+      "day": 51,
+      "inventory": 0
+    },
+    {
+      "day": 52,
+      "inventory": 0
+    },
+    {
+      "day": 53,
+      "inventory": 0
+    },
+    {
+      "day": 54,
+      "inventory": 0
+    },
+    {
+      "day": 55,
+      "inventory": 0
+    },
+    {
+      "day": 56,
+      "inventory": 0
+    },
+    {
+      "day": 57,
+      "inventory": 0
+    },
+    {
+      "day": 58,
+      "inventory": 0
+    },
+    {
+      "day": 59,
+      "inventory": 0
+    },
+    {
+      "day": 60,
+      "inventory": 0
+    },
+    {
+      "day": 61,
+      "inventory": 0
+    },
+    {
+      "day": 62,
+      "inventory": 0
+    },
+    {
+      "day": 63,
+      "inventory": 0
+    },
+    {
+      "day": 64,
+      "inventory": 0
+    },
+    {
+      "day": 65,
+      "inventory": 0
+    },
+    {
+      "day": 66,
+      "inventory": 0
+    },
+    {
+      "day": 67,
+      "inventory": 0
+    },
+    {
+      "day": 68,
+      "inventory": 0
+    },
+    {
+      "day": 69,
+      "inventory": 0
+    },
+    {
+      "day": 70,
+      "inventory": 0
+    },
+    {
+      "day": 71,
+      "inventory": 0
+    },
+    {
+      "day": 72,
+      "inventory": 0
+    },
+    {
+      "day": 73,
+      "inventory": 0
+    },
+    {
+      "day": 74,
+      "inventory": 0
+    },
+    {
+      "day": 75,
+      "inventory": 0
+    },
+    {
+      "day": 76,
+      "inventory": 0
+    },
+    {
+      "day": 77,
+      "inventory": 0
+    },
+    {
+      "day": 78,
+      "inventory": 0
+    },
+    {
+      "day": 79,
+      "inventory": 0
+    },
+    {
+      "day": 80,
+      "inventory": 0
+    },
+    {
+      "day": 81,
+      "inventory": 0
+    },
+    {
+      "day": 82,
+      "inventory": 0
+    },
+    {
+      "day": 83,
+      "inventory": 0
+    },
+    {
+      "day": 84,
+      "inventory": 0
+    },
+    {
+      "day": 85,
+      "inventory": 0
+    },
+    {
+      "day": 86,
+      "inventory": 0
+    },
+    {
+      "day": 87,
+      "inventory": 0
+    },
+    {
+      "day": 88,
+      "inventory": 0
+    },
+    {
+      "day": 89,
+      "inventory": 0
+    },
+    {
+      "day": 90,
+      "inventory": 0
+    }
+  ],
+  "intervention_day": 32,
+  "safety_stock_threshold": 110
+}

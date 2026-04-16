@@ -1,0 +1,729 @@
+{
+  "sku": "Tungsten Precision Component",
+  "baseline": [
+    {
+      "day": 1,
+      "inventory": 430
+    },
+    {
+      "day": 2,
+      "inventory": 425
+    },
+    {
+      "day": 3,
+      "inventory": 420
+    },
+    {
+      "day": 4,
+      "inventory": 415
+    },
+    {
+      "day": 5,
+      "inventory": 410
+    },
+    {
+      "day": 6,
+      "inventory": 405
+    },
+    {
+      "day": 7,
+      "inventory": 400
+    },
+    {
+      "day": 8,
+      "inventory": 395
+    },
+    {
+      "day": 9,
+      "inventory": 390
+    },
+    {
+      "day": 10,
+      "inventory": 385
+    },
+    {
+      "day": 11,
+      "inventory": 380
+    },
+    {
+      "day": 12,
+      "inventory": 375
+    },
+    {
+      "day": 13,
+      "inventory": 370
+    },
+    {
+      "day": 14,
+      "inventory": 365
+    },
+    {
+      "day": 15,
+      "inventory": 360
+    },
+    {
+      "day": 16,
+      "inventory": 355
+    },
+    {
+      "day": 17,
+      "inventory": 350
+    },
+    {
+      "day": 18,
+      "inventory": 345
+    },
+    {
+      "day": 19,
+      "inventory": 340
+    },
+    {
+      "day": 20,
+      "inventory": 335
+    },
+    {
+      "day": 21,
+      "inventory": 330
+    },
+    {
+      "day": 22,
+      "inventory": 325
+    },
+    {
+      "day": 23,
+      "inventory": 320
+    },
+    {
+      "day": 24,
+      "inventory": 315
+    },
+    {
+      "day": 25,
+      "inventory": 310
+    },
+    {
+      "day": 26,
+      "inventory": 305
+    },
+    {
+      "day": 27,
+      "inventory": 300
+    },
+    {
+      "day": 28,
+      "inventory": 295
+    },
+    {
+      "day": 29,
+      "inventory": 290
+    },
+    {
+      "day": 30,
+      "inventory": 285
+    },
+    {
+      "day": 31,
+      "inventory": 280
+    },
+    {
+      "day": 32,
+      "inventory": 275
+    },
+    {
+      "day": 33,
+      "inventory": 270
+    },
+    {
+      "day": 34,
+      "inventory": 265
+    },
+    {
+      "day": 35,
+      "inventory": 260
+    },
+    {
+      "day": 36,
+      "inventory": 255
+    },
+    {
+      "day": 37,
+      "inventory": 250
+    },
+    {
+      "day": 38,
+      "inventory": 245
+    },
+    {
+      "day": 39,
+      "inventory": 240
+    },
+    {
+      "day": 40,
+      "inventory": 235
+    },
+    {
+      "day": 41,
+      "inventory": 230
+    },
+    {
+      "day": 42,
+      "inventory": 225
+    },
+    {
+      "day": 43,
+      "inventory": 220
+    },
+    {
+      "day": 44,
+      "inventory": 215
+    },
+    {
+      "day": 45,
+      "inventory": 210
+    },
+    {
+      "day": 46,
+      "inventory": 205
+    },
+    {
+      "day": 47,
+      "inventory": 200
+    },
+    {
+      "day": 48,
+      "inventory": 195
+    },
+    {
+      "day": 49,
+      "inventory": 190
+    },
+    {
+      "day": 50,
+      "inventory": 185
+    },
+    {
+      "day": 51,
+      "inventory": 180
+    },
+    {
+      "day": 52,
+      "inventory": 175
+    },
+    {
+      "day": 53,
+      "inventory": 170
+    },
+    {
+      "day": 54,
+      "inventory": 165
+    },
+    {
+      "day": 55,
+      "inventory": 160
+    },
+    {
+      "day": 56,
+      "inventory": 155
+    },
+    {
+      "day": 57,
+      "inventory": 150
+    },
+    {
+      "day": 58,
+      "inventory": 145
+    },
+    {
+      "day": 59,
+      "inventory": 140
+    },
+    {
+      "day": 60,
+      "inventory": 135
+    },
+    {
+      "day": 61,
+      "inventory": 130
+    },
+    {
+      "day": 62,
+      "inventory": 125
+    },
+    {
+      "day": 63,
+      "inventory": 120
+    },
+    {
+      "day": 64,
+      "inventory": 115
+    },
+    {
+      "day": 65,
+      "inventory": 110
+    },
+    {
+      "day": 66,
+      "inventory": 105
+    },
+    {
+      "day": 67,
+      "inventory": 100
+    },
+    {
+      "day": 68,
+      "inventory": 95
+    },
+    {
+      "day": 69,
+      "inventory": 90
+    },
+    {
+      "day": 70,
+      "inventory": 85
+    },
+    {
+      "day": 71,
+      "inventory": 80
+    },
+    {
+      "day": 72,
+      "inventory": 75
+    },
+    {
+      "day": 73,
+      "inventory": 70
+    },
+    {
+      "day": 74,
+      "inventory": 65
+    },
+    {
+      "day": 75,
+      "inventory": 60
+    },
+    {
+      "day": 76,
+      "inventory": 55
+    },
+    {
+      "day": 77,
+      "inventory": 50
+    },
+    {
+      "day": 78,
+      "inventory": 45
+    },
+    {
+      "day": 79,
+      "inventory": 40
+    },
+    {
+      "day": 80,
+      "inventory": 35
+    },
+    {
+      "day": 81,
+      "inventory": 30
+    },
+    {
+      "day": 82,
+      "inventory": 25
+    },
+    {
+      "day": 83,
+      "inventory": 20
+    },
+    {
+      "day": 84,
+      "inventory": 15
+    },
+    {
+      "day": 85,
+      "inventory": 10
+    },
+    {
+      "day": 86,
+      "inventory": 5
+    },
+    {
+      "day": 87,
+      "inventory": 0
+    },
+    {
+      "day": 88,
+      "inventory": 0
+    },
+    {
+      "day": 89,
+      "inventory": 0
+    },
+    {
+      "day": 90,
+      "inventory": 0
+    }
+  ],
+  "disruption": [
+    {
+      "day": 1,
+      "inventory": 430
+    },
+    {
+      "day": 2,
+      "inventory": 425
+    },
+    {
+      "day": 3,
+      "inventory": 420
+    },
+    {
+      "day": 4,
+      "inventory": 415
+    },
+    {
+      "day": 5,
+      "inventory": 410
+    },
+    {
+      "day": 6,
+      "inventory": 405
+    },
+    {
+      "day": 7,
+      "inventory": 400
+    },
+    {
+      "day": 8,
+      "inventory": 395
+    },
+    {
+      "day": 9,
+      "inventory": 390
+    },
+    {
+      "day": 10,
+      "inventory": 385
+    },
+    {
+      "day": 11,
+      "inventory": 380
+    },
+    {
+      "day": 12,
+      "inventory": 375
+    },
+    {
+      "day": 13,
+      "inventory": 370
+    },
+    {
+      "day": 14,
+      "inventory": 365
+    },
+    {
+      "day": 15,
+      "inventory": 360
+    },
+    {
+      "day": 16,
+      "inventory": 355
+    },
+    {
+      "day": 17,
+      "inventory": 350
+    },
+    {
+      "day": 18,
+      "inventory": 345
+    },
+    {
+      "day": 19,
+      "inventory": 340
+    },
+    {
+      "day": 20,
+      "inventory": 335
+    },
+    {
+      "day": 21,
+      "inventory": 330
+    },
+    {
+      "day": 22,
+      "inventory": 325
+    },
+    {
+      "day": 23,
+      "inventory": 320
+    },
+    {
+      "day": 24,
+      "inventory": 315
+    },
+    {
+      "day": 25,
+      "inventory": 310
+    },
+    {
+      "day": 26,
+      "inventory": 305
+    },
+    {
+      "day": 27,
+      "inventory": 300
+    },
+    {
+      "day": 28,
+      "inventory": 295
+    },
+    {
+      "day": 29,
+      "inventory": 290
+    },
+    {
+      "day": 30,
+      "inventory": 285
+    },
+    {
+      "day": 31,
+      "inventory": 280
+    },
+    {
+      "day": 32,
+      "inventory": 275
+    },
+    {
+      "day": 33,
+      "inventory": 270
+    },
+    {
+      "day": 34,
+      "inventory": 265
+    },
+    {
+      "day": 35,
+      "inventory": 260
+    },
+    {
+      "day": 36,
+      "inventory": 255
+    },
+    {
+      "day": 37,
+      "inventory": 250
+    },
+    {
+      "day": 38,
+      "inventory": 245
+    },
+    {
+      "day": 39,
+      "inventory": 240
+    },
+    {
+      "day": 40,
+      "inventory": 235
+    },
+    {
+      "day": 41,
+      "inventory": 230
+    },
+    {
+      "day": 42,
+      "inventory": 225
+    },
+    {
+      "day": 43,
+      "inventory": 220
+    },
+    {
+      "day": 44,
+      "inventory": 215
+    },
+    {
+      "day": 45,
+      "inventory": 210
+    },
+    {
+      "day": 46,
+      "inventory": 203.0
+    },
+    {
+      "day": 47,
+      "inventory": 196.0
+    },
+    {
+      "day": 48,
+      "inventory": 189.0
+    },
+    {
+      "day": 49,
+      "inventory": 182.0
+    },
+    {
+      "day": 50,
+      "inventory": 175.0
+    },
+    {
+      "day": 51,
+      "inventory": 168.0
+    },
+    {
+      "day": 52,
+      "inventory": 161.0
+    },
+    {
+      "day": 53,
+      "inventory": 154.0
+    },
+    {
+      "day": 54,
+      "inventory": 147.0
+    },
+    {
+      "day": 55,
+      "inventory": 140.0
+    },
+    {
+      "day": 56,
+      "inventory": 133.0
+    },
+    {
+      "day": 57,
+      "inventory": 126.0
+    },
+    {
+      "day": 58,
+      "inventory": 119.0
+    },
+    {
+      "day": 59,
+      "inventory": 112.0
+    },
+    {
+      "day": 60,
+      "inventory": 105.0
+    },
+    {
+      "day": 61,
+      "inventory": 98.0
+    },
+    {
+      "day": 62,
+      "inventory": 91.0
+    },
+    {
+      "day": 63,
+      "inventory": 84.0
+    },
+    {
+      "day": 64,
+      "inventory": 77.0
+    },
+    {
+      "day": 65,
+      "inventory": 70.0
+    },
+    {
+      "day": 66,
+      "inventory": 63.0
+    },
+    {
+      "day": 67,
+      "inventory": 56.0
+    },
+    {
+      "day": 68,
+      "inventory": 49.0
+    },
+    {
+      "day": 69,
+      "inventory": 42.0
+    },
+    {
+      "day": 70,
+      "inventory": 35.0
+    },
+    {
+      "day": 71,
+      "inventory": 28.0
+    },
+    {
+      "day": 72,
+      "inventory": 21.0
+    },
+    {
+      "day": 73,
+      "inventory": 14.0
+    },
+    {
+      "day": 74,
+      "inventory": 7.0
+    },
+    {
+      "day": 75,
+      "inventory": 0
+    },
+    {
+      "day": 76,
+      "inventory": 0
+    },
+    {
+      "day": 77,
+      "inventory": 0
+    },
+    {
+      "day": 78,
+      "inventory": 0
+    },
+    {
+      "day": 79,
+      "inventory": 0
+    },
+    {
+      "day": 80,
+      "inventory": 0
+    },
+    {
+      "day": 81,
+      "inventory": 0
+    },
+    {
+      "day": 82,
+      "inventory": 0
+    },
+    {
+      "day": 83,
+      "inventory": 0
+    },
+    {
+      "day": 84,
+      "inventory": 0
+    },
+    {
+      "day": 85,
+      "inventory": 0
+    },
+    {
+      "day": 86,
+      "inventory": 0
+    },
+    {
+      "day": 87,
+      "inventory": 0
+    },
+    {
+      "day": 88,
+      "inventory": 0
+    },
+    {
+      "day": 89,
+      "inventory": 0
+    },
+    {
+      "day": 90,
+      "inventory": 0
+    }
+  ],
+  "intervention_day": 61,
+  "safety_stock_threshold": 95
+}
